@@ -1,7 +1,7 @@
-@font-face{font-family:'DM Sans';font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/dm-sans-400.woff2) format('woff2');}
-@font-face{font-family:'DM Sans';font-style:normal;font-weight:500;font-display:swap;src:url(../fonts/dm-sans-500.woff2) format('woff2');}
-@font-face{font-family:'DM Sans';font-style:normal;font-weight:700;font-display:swap;src:url(../fonts/dm-sans-700.woff2) format('woff2');}
-@font-face{font-family:'DM Sans';font-style:normal;font-weight:800;font-display:swap;src:url(../fonts/dm-sans-800.woff2) format('woff2');}
+@font-face{font-family:'DM Sans';font-style:normal;font-weight:400;font-display:swap;src:url(dm-sans-400.woff2) format('woff2');}
+@font-face{font-family:'DM Sans';font-style:normal;font-weight:500;font-display:swap;src:url(dm-sans-500.woff2) format('woff2');}
+@font-face{font-family:'DM Sans';font-style:normal;font-weight:700;font-display:swap;src:url(dm-sans-700.woff2) format('woff2');}
+@font-face{font-family:'DM Sans';font-style:normal;font-weight:800;font-display:swap;src:url(dm-sans-800.woff2) format('woff2');}
 
 :root{
   /* Teals doux — couleur maîtresse (contrastes vérifiés WCAG AA) */
@@ -265,16 +265,16 @@ body.rtl
   body.rtl
 }
 
-section.page#apropos::before{background-image:url("../img/image-d42fc4.svg");}
-section.page#partenaires::before{background-image:url("../img/image-658209.svg");}
-section.page#sante::before{background-image:url("../img/image-e9523f.svg");}
-section.page#outils::before{background-image:url("../img/image-eed823.svg");}
-section.page#stats::before{background-image:url("../img/image-906f87.svg");}
-section.page#projets::before{background-image:url("../img/image-146883.svg");}
-section.page#actualites::before{background-image:url("../img/image-4c9541.svg");}
-section.page#don::before{background-image:url("../img/image-44ce52.svg");}
-section.page#contact::before{background-image:url("../img/image-f87f40.svg");}
-section.page#ressources::before{background-image:url("../img/image-1e9476.svg");}
+section.page#apropos::before{background-image:url("image-d42fc4.svg");}
+section.page#partenaires::before{background-image:url("image-658209.svg");}
+section.page#sante::before{background-image:url("image-e9523f.svg");}
+section.page#outils::before{background-image:url("image-eed823.svg");}
+section.page#stats::before{background-image:url("image-906f87.svg");}
+section.page#projets::before{background-image:url("image-146883.svg");}
+section.page#actualites::before{background-image:url("image-4c9541.svg");}
+section.page#don::before{background-image:url("image-44ce52.svg");}
+section.page#contact::before{background-image:url("image-f87f40.svg");}
+section.page#ressources::before{background-image:url("image-1e9476.svg");}
 
 
 
