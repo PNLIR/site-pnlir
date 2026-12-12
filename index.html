@@ -1656,6 +1656,239 @@ footer{background:var(--pd);color:#D4DBDA;padding:54px 0 22px;border-top:3px sol
 .ctx.warn .ctx-n{color:var(--danger);}
 .ctx p{font-size:.81rem;color:var(--gray);line-height:1.65;}
 
+/* ===== Enquete CAP 2026 ===== */
+.cap{margin:6px 0 30px;}
+.cap-hero{display:grid;grid-template-columns:1.35fr 1fr;gap:28px;align-items:center;
+  background:linear-gradient(135deg,var(--pd),var(--primary));color:#fff;border-radius:var(--r);
+  padding:30px 32px;margin-bottom:30px;box-shadow:0 12px 30px rgba(31,90,35,.22);position:relative;overflow:hidden;}
+.cap-hero::after{content:'';position:absolute;right:-70px;top:-70px;width:240px;height:240px;border-radius:50%;
+  background:rgba(255,255,255,.07);pointer-events:none;}
+.cap-oeil{display:inline-block;font-size:.66rem;font-weight:700;text-transform:uppercase;letter-spacing:1px;
+  padding:3px 12px;border-radius:4px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);margin-bottom:12px;}
+.cap-hero h3{font-family:'DM Sans','Segoe UI',Tahoma,Arial,sans-serif;font-size:1.55rem;font-weight:600;line-height:1.22;margin-bottom:10px;color:#fff;}
+.cap-hero p{font-size:.86rem;line-height:1.7;color:rgba(255,255,255,.88);}
+.cap-hero .cap-leg{margin-top:16px;}
+.cap-hero .lg{color:#fff;}
+.cap-hero .lg.pn::before{background:#B9BCE6;}
+.cap-hero-n{display:grid;grid-template-columns:1fr 1fr;gap:12px;position:relative;z-index:1;}
+.cap-hero-n div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:8px;padding:14px 16px;
+  font-size:.74rem;color:rgba(255,255,255,.85);line-height:1.35;}
+.cap-hero-n b{display:block;font-size:1.65rem;font-weight:800;color:#fff;letter-spacing:-.5px;margin-bottom:2px;}
+
+.cap-leg{display:flex;flex-wrap:wrap;gap:16px;font-size:.76rem;font-weight:600;color:var(--dark);margin-bottom:14px;}
+.cap-leg .lg{display:inline-flex;align-items:center;gap:7px;}
+.cap-leg .lg::before{content:'';width:11px;height:11px;border-radius:50%;}
+.cap-leg .lg.bzv::before{background:var(--primary);}
+.cap-leg .lg.pn::before{background:var(--sec);}
+.cap-leg small{font-weight:500;opacity:.7;}
+.cap-hero .lg.bzv::before{background:#A5D6A7;}
+
+.cap-part{display:flex;gap:16px;align-items:flex-start;margin:34px 0 18px;}
+.cap-num{flex:0 0 42px;height:42px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  background:var(--acc-soft);color:var(--acc);font-weight:800;font-size:1.1rem;border:1px solid rgba(173,42,47,.25);}
+.cap-part h4{font-family:'DM Sans','Segoe UI',Tahoma,Arial,sans-serif;font-size:1.3rem;font-weight:600;color:var(--pd);margin-bottom:3px;}
+.cap-part p{font-size:.88rem;color:var(--gray);line-height:1.6;}
+
+.cap-card{background:rgba(255,255,255,.66);border:1px solid var(--border);border-radius:var(--r);
+  padding:22px 22px 20px;box-shadow:var(--sh);margin-bottom:18px;min-width:0;}
+.cap-card h5{font-size:.95rem;font-weight:700;color:var(--primary);margin-bottom:6px;line-height:1.35;}
+.cap-sub{font-size:.8rem;color:var(--gray);line-height:1.6;margin-bottom:16px;}
+.cap-g2{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
+.cap-g2 > .cap-card{margin-bottom:18px;}
+.cap-g2b{grid-template-columns:1fr 1.1fr;}
+.cap-g2c{grid-template-columns:1.05fr 1fr;}
+.cap-g3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;}
+.cap-fn{font-size:.72rem;color:var(--gray);margin-top:12px;font-style:italic;}
+
+/* anneau a segments */
+.cap-donut-w{display:flex;align-items:center;gap:22px;margin:4px 0 18px;}
+.cap-donut{position:relative;flex:0 0 150px;width:150px;height:150px;}
+.cap-donut svg{width:100%;height:100%;transform:rotate(0deg);}
+.cap-seg{animation:capArc 1.1s cubic-bezier(.22,.9,.3,1) both;}
+.cap-donut-c{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  font-size:.7rem;color:var(--gray);text-align:center;line-height:1.2;padding:0 30px;}
+.cap-donut-c b{font-size:1.75rem;font-weight:800;color:var(--acc);letter-spacing:-.5px;}
+.cap-key{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:9px;flex:1;}
+.cap-key li{display:flex;align-items:center;gap:9px;font-size:.82rem;color:var(--dark);}
+.cap-key li i{width:12px;height:12px;border-radius:3px;flex-shrink:0;}
+.cap-key li b{margin-left:auto;font-weight:700;color:var(--dark);}
+.cap-stacks{display:flex;flex-direction:column;gap:8px;}
+.cap-stack{display:grid;grid-template-columns:92px 1fr;gap:10px;align-items:center;}
+.cap-stack em{font-style:normal;font-size:.76rem;font-weight:600;color:var(--dark);}
+.cap-stack span{display:flex;height:13px;border-radius:7px;overflow:hidden;background:#EFEBE3;}
+.cap-stack span i{display:block;height:100%;animation:capGrow 1s cubic-bezier(.22,.9,.3,1) both;transform-origin:left;}
+.cap-stack-n{font-size:.72rem;color:var(--gray);margin-top:9px;line-height:1.5;}
+
+/* anneaux simples */
+.cap-rings{display:grid;grid-template-columns:1fr 1fr;gap:16px 14px;}
+.cap-ri{display:flex;align-items:center;gap:12px;}
+.cap-ring{flex:0 0 74px;width:74px;height:74px;}
+.cap-ring text{font-size:8.4px;font-weight:800;fill:var(--dark);font-family:inherit;}
+.cap-ri p{font-size:.79rem;color:var(--dark);line-height:1.4;}
+.cap-arc{animation:capArc 1.2s cubic-bezier(.22,.9,.3,1) both;}
+.cap-mini{display:flex;gap:11px;align-items:flex-start;margin-top:14px;padding:12px 14px;border-radius:6px;
+  background:var(--acc-soft);border:1px solid rgba(173,42,47,.18);}
+.cap-mini i{color:var(--acc);margin-top:2px;}
+.cap-mini p{font-size:.79rem;color:var(--dark);line-height:1.55;}
+.cap-mini b{color:var(--acc);}
+
+/* haltères */
+.cap-dbs{display:flex;flex-direction:column;gap:12px;}
+.cap-db,.cap-db-ax{display:grid;grid-template-columns:220px 1fr;gap:16px;align-items:center;}
+.cap-db-l{display:flex;justify-content:space-between;gap:10px;font-size:.82rem;color:var(--dark);}
+.cap-db-l b{color:var(--gray);font-weight:700;font-size:.78rem;}
+.cap-db-t{position:relative;height:16px;margin:0 8px;}
+.cap-db-t::before{content:'';position:absolute;left:0;right:0;top:7px;height:2px;background:#EFEBE3;border-radius:2px;}
+.cap-db-r{position:absolute;top:6px;height:4px;background:linear-gradient(90deg,rgba(46,125,50,.35),rgba(43,43,94,.35));border-radius:2px;}
+.cap-db-t i{position:absolute;top:1px;width:14px;height:14px;margin-left:-7px;border-radius:50%;border:2px solid #fff;
+  box-shadow:0 1px 4px rgba(0,0,0,.25);animation:capPop .6s cubic-bezier(.22,.9,.3,1) both;}
+.cap-db-t i.bzv{background:var(--primary);}
+.cap-db-t i.pn{background:var(--sec);}
+.cap-db-axt{position:relative;height:16px;margin:0 8px;border-top:1px dashed var(--border);}
+.cap-db-axt span{position:absolute;top:3px;transform:translateX(-50%);font-size:.68rem;color:var(--gray);}
+
+/* barres horizontales */
+.cap-hbs{display:flex;flex-direction:column;gap:10px;}
+.cap-hb{display:grid;grid-template-columns:minmax(0,1.15fr) 1.6fr 56px;gap:12px;align-items:center;}
+.cap-hb-l{font-size:.8rem;color:var(--dark);line-height:1.3;}
+.cap-hb-t{height:12px;background:#EFEBE3;border-radius:6px;overflow:hidden;}
+.cap-hb-t i{display:block;height:100%;border-radius:6px;animation:capGrow 1s cubic-bezier(.22,.9,.3,1) both;transform-origin:left;}
+.cap-hb-v{font-size:.8rem;font-weight:700;color:var(--dark);text-align:right;}
+.cap-hbs.alerte .cap-hb:last-child .cap-hb-v{color:var(--acc);}
+
+/* colonnes */
+.cap-cols{display:flex;align-items:flex-end;gap:8px;height:240px;padding-top:6px;}
+.cap-col{flex:1;display:flex;flex-direction:column;align-items:center;height:100%;min-width:0;}
+.cap-col b{font-size:.76rem;font-weight:700;color:var(--sec);margin-bottom:4px;}
+.cap-col span{flex:1;width:100%;display:flex;align-items:flex-end;justify-content:center;border-bottom:1px solid var(--border);}
+.cap-col span i{max-width:44px;}
+.cap-col span i{display:block;width:100%;border-radius:5px 5px 0 0;background:linear-gradient(180deg,#4A4A8A,var(--sec));
+  animation:capRise 1s cubic-bezier(.22,.9,.3,1) both;transform-origin:bottom;}
+.cap-col:nth-child(n+7) span i{background:linear-gradient(180deg,#E59599,var(--acc));}
+.cap-col em{font-style:normal;font-size:.68rem;color:var(--gray);text-align:center;line-height:1.2;margin-top:6px;height:2.5em;
+}
+.cap-col{position:relative;padding-bottom:36px;}
+.cap-col em{position:absolute;bottom:0;left:-4px;right:-4px;}
+
+/* jauges */
+.cap-gauges{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;}
+.cap-gi{text-align:center;}
+.cap-gauge{width:100%;max-width:150px;height:auto;display:block;margin:0 auto;}
+.cap-gi b{display:block;font-size:1.3rem;font-weight:800;color:var(--primary);margin-top:-8px;letter-spacing:-.3px;}
+.cap-gi p{font-size:.76rem;color:var(--gray);line-height:1.4;margin-top:4px;}
+
+/* freins */
+.cap-frein,.cap-ok{border-top:3px solid var(--acc);}
+.cap-ok{border-top-color:var(--primary);}
+.cap-fr-n{font-size:2.1rem;font-weight:800;color:var(--acc);letter-spacing:-.5px;line-height:1;margin-bottom:6px;}
+.cap-ok .cap-fr-n{color:var(--primary);}
+.cap-frein h5,.cap-ok h5{color:var(--dark);font-weight:600;font-size:.86rem;min-height:2.7em;}
+
+/* mini-barres par ville */
+.cap-vv{display:flex;flex-direction:column;gap:6px;margin-top:10px;}
+.cap-v{display:grid;grid-template-columns:30px 1fr 50px;gap:8px;align-items:center;}
+.cap-v em{font-style:normal;font-size:.64rem;font-weight:700;letter-spacing:.4px;color:var(--gray);}
+.cap-v span{height:7px;border-radius:4px;background:#EFEBE3;overflow:hidden;}
+.cap-v span i{display:block;height:100%;border-radius:4px;animation:capGrow 1s cubic-bezier(.22,.9,.3,1) both;transform-origin:left;}
+.cap-v.bzv span i{background:var(--primary);}
+.cap-v.pn span i{background:var(--sec);}
+.cap-v b{font-size:.72rem;font-weight:700;color:var(--dark);text-align:right;}
+
+/* gaufre */
+.cap-waf-w{display:flex;align-items:center;gap:22px;}
+.cap-waf{flex:0 0 190px;display:grid;grid-template-columns:repeat(10,1fr);gap:3px;}
+.cap-waf i{display:block;aspect-ratio:1;border-radius:3px;animation:capPop .5s ease both;}
+.cap-waf i:nth-child(10n+1){animation-delay:.05s}.cap-waf i:nth-child(10n+5){animation-delay:.15s}.cap-waf i:nth-child(10n+9){animation-delay:.25s}
+
+/* tuiles */
+.cap-tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:18px;}
+.cap-tile{background:rgba(255,255,255,.66);border:1px solid var(--border);border-radius:var(--r);padding:16px 16px 14px;box-shadow:var(--sh);}
+.cap-tile-h{display:flex;align-items:center;justify-content:space-between;margin-bottom:6px;}
+.cap-tic{width:38px;height:38px;flex-shrink:0;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  background:var(--gl);border:1px solid var(--border);color:var(--primary);font-size:.85rem;}
+.cap-tic svg{width:17px !important;height:17px !important;}
+.cap-tile-h b{font-size:1.55rem;font-weight:800;color:var(--dark);letter-spacing:-.4px;}
+.cap-tile p{font-size:.78rem;color:var(--gray);line-height:1.4;min-height:2.8em;}
+
+/* personnes a risque */
+.cap-rk-h,.cap-rk{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:16px;align-items:center;}
+.cap-rk-h{margin-bottom:8px;}
+.cap-rk-h span{font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.8px;}
+.cap-rk-h .hta{color:var(--acc);} .cap-rk-h .dia{color:#B8860B;}
+.cap-rks{display:flex;flex-direction:column;}
+.cap-rk{padding:9px 0;border-top:1px solid var(--border);}
+.cap-rk-l{font-size:.81rem;color:var(--dark);}
+.cap-rk-b{display:grid;grid-template-columns:1fr 50px;gap:8px;align-items:center;}
+.cap-rk-b span{height:9px;border-radius:5px;background:#EFEBE3;overflow:hidden;}
+.cap-rk-b span i{display:block;height:100%;border-radius:5px;animation:capGrow 1s cubic-bezier(.22,.9,.3,1) both;transform-origin:left;}
+.cap-rk-b.hta span i{background:var(--acc);}
+.cap-rk-b.dia span i{background:var(--jaune);}
+.cap-rk-b b{font-size:.76rem;font-weight:700;color:var(--dark);text-align:right;}
+
+/* bilan */
+.cap-fin{display:grid;grid-template-columns:260px 1fr;gap:0;border-radius:var(--r);overflow:hidden;
+  border:1px solid var(--border);box-shadow:var(--sh);margin:26px 0 12px;background:rgba(255,255,255,.66);}
+.cap-fin-n{background:var(--sec);color:#fff;padding:26px 24px;}
+.cap-fin-n > b{display:block;font-size:2.8rem;font-weight:800;letter-spacing:-1px;line-height:1;margin-bottom:8px;}
+.cap-fin-n p{font-size:.82rem;line-height:1.55;color:rgba(255,255,255,.88);margin-bottom:6px;}
+.cap-fin-n .cap-v em,.cap-fin-n .cap-v b{color:#fff;}
+.cap-fin-n .cap-v span{background:rgba(255,255,255,.18);}
+.cap-fin-n .cap-v.bzv span i{background:#A5D6A7;}
+.cap-fin-n .cap-v.pn span i{background:#fff;}
+.cap-fin-t{padding:24px 26px;}
+.cap-fin-t h5{display:flex;align-items:center;gap:9px;font-size:1rem;font-weight:700;color:var(--primary);margin-bottom:8px;}
+.cap-fin-c{font-size:.86rem;color:var(--lire);line-height:1.7;margin-bottom:12px;}
+.cap-fin-t ol{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:7px;}
+.cap-fin-t li{font-size:.84rem;color:var(--dark);line-height:1.55;padding-left:4px;}
+.cap-fin-t li::marker{color:var(--acc);font-weight:800;}
+.cap-suite{margin-top:40px !important;padding-top:26px;border-top:1px solid var(--border);}
+
+.pj-etat.fait{background:rgba(46,125,50,.12);color:var(--pd);border-color:rgba(46,125,50,.3);}
+.pj-res{display:inline-flex;align-items:center;gap:7px;margin-top:10px;margin-left:8px;font-size:.8rem;font-weight:700;color:var(--primary);}
+.pj-res:hover{color:var(--pd);text-decoration:underline;}
+
+@keyframes capGrow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes capRise{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes capArc{from{stroke-dasharray:0 100}}
+@keyframes capPop{from{transform:scale(0);opacity:0}to{transform:scale(1);opacity:1}}
+@media (prefers-reduced-motion:reduce){.cap *{animation:none !important;}}
+
+body.rtl .cap-stack span i,body.rtl .cap-hb-t i,body.rtl .cap-v span i,body.rtl .cap-rk-b span i{transform-origin:right;}
+body.rtl .cap-hb-v,body.rtl .cap-v b,body.rtl .cap-rk-b b{text-align:left;}
+body.rtl .cap-key li b{margin-left:0;margin-right:auto;}
+body.rtl .cap-fin-t ol{padding-left:0;padding-right:20px;}
+body.rtl .cap-db-t,body.rtl .cap-db-axt{direction:ltr;}
+
+@media (max-width:980px){
+  .cap-gauges{grid-template-columns:repeat(3,1fr);}
+  .cap-tiles{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:760px){
+  .cap-hero{grid-template-columns:1fr;padding:24px 20px;}
+  .cap-hero h3{font-size:1.3rem;}
+  .cap-g2,.cap-g2b,.cap-g2c,.cap-g3{grid-template-columns:1fr;gap:0;}
+  .cap-g3 > .cap-card{margin-bottom:14px;}
+  .cap-card{padding:18px 16px;}
+  .cap-donut-w,.cap-waf-w{flex-direction:column;align-items:stretch;}
+  .cap-donut{margin:0 auto;}
+  .cap-waf{flex:none;width:100%;max-width:240px;margin:0 auto;}
+  .cap-rings{grid-template-columns:1fr;}
+  .cap-db,.cap-db-ax{grid-template-columns:1fr;gap:4px;}
+  .cap-db-ax > div:first-child{display:none;}
+  .cap-hb{grid-template-columns:1fr 50px;}
+  .cap-hb-l{grid-column:1 / -1;}
+  .cap-gauges{grid-template-columns:repeat(2,1fr);}
+  .cap-tiles{grid-template-columns:1fr 1fr;gap:10px;}
+  .cap-tile{padding:14px 12px;}
+  .cap-tile-h b{font-size:1.3rem;}
+  .cap-rk-h,.cap-rk{grid-template-columns:1fr 1fr;gap:6px 12px;}
+  .cap-rk-l{grid-column:1 / -1;}
+  .cap-rk-h > div{display:none;}
+  .cap-fin{grid-template-columns:1fr;}
+  .cap-cols{gap:4px;}
+  .cap-col em{font-size:.6rem;}
+}
+
 .sources{background:#fff;border:1px solid var(--border);border-radius:var(--r);padding:24px;box-shadow:var(--sh);}
 .sources h4{font-size:.95rem;color:var(--primary);margin-bottom:14px;font-weight:700;}
 .sources ol{padding-left:20px;}
@@ -3158,7 +3391,7 @@ document.documentElement.className += ' js';
 <!-- Statistiques -->
 <section class="page" id="stats">
   <div class="section-wrap">
-    <div class="section-hd reveal"><span class="oeil" data-i18n="oeil.stats.title">Les chiffres</span><h2 data-i18n="stats.title">Données sur la maladie rénale au Congo</h2><p data-i18n="stats.sub">Chiffres issus d'études scientifiques publiées et évaluées par les pairs. Chaque indicateur renvoie à sa source.</p></div>
+    <div class="section-hd reveal"><span class="oeil" data-i18n="oeil.stats.title">Les chiffres</span><h2 data-i18n="stats.title">Données sur la maladie rénale au Congo</h2><p data-i18n="stats.sub">Chiffres issus d’études scientifiques publiées et des enquêtes menées par le programme. Chaque indicateur renvoie à sa source.</p></div>
 
     <!-- Avertissement méthodologique -->
     <div class="data-note">
@@ -3167,6 +3400,70 @@ document.documentElement.className += ' js';
       <span data-i18n="stats.note.d">Il n'existe à ce jour aucune étude de prévalence en population générale en République du Congo. Les données ci-dessous proviennent d'études hospitalières et multicentriques publiées ; elles décrivent les patients pris en charge, et non l'ensemble de la population. Le renforcement du dépistage national vise précisément à combler ce manque.</span></div>
     </div>
 
+
+    <!-- Enquête CAP 2026 -->
+    <div class="cap" id="anc-cap">
+<div class="cap-hero">
+  <div class="cap-hero-t">
+    <span class="cap-oeil"><span data-i18n="cap.oeil">Enquête CAP 2026</span></span>
+    <h3><span data-i18n="cap.titre">Ce que la population sait, pense et fait de l’insuffisance rénale</span></h3>
+    <p><span data-i18n="cap.intro">Étude transversale menée par le PNLIR auprès d’adultes rencontrés dans les quartiers de Brazzaville (22-24 septembre 2026) et de Pointe-Noire (22-27 septembre 2026). C’est la première enquête communautaire de ce type sur la maladie rénale au Congo.</span></p>
+    <div class="cap-leg"><span class="lg bzv">Brazzaville <small>(BZV)</small></span><span class="lg pn">Pointe-Noire <small>(PNR)</small></span></div>
+  </div>
+  <div class="cap-hero-n">
+    <div><b>1 785</b><span data-i18n="cap.h1">adultes interrogés</span></div>
+    <div><b>60</b><span data-i18n="cap.h2">quartiers enquêtés</span></div>
+    <div><b>16</b><span data-i18n="cap.h3">arrondissements</span></div>
+    <div><b>102,6 %</b><span data-i18n="cap.h4">de l’effectif prévu atteint</span></div>
+  </div>
+</div>
+
+<div class="cap-part"><span class="cap-num">1</span><div><h4><span data-i18n="cap.p1.t">Connaissances</span></h4><p><span data-i18n="cap.p1.c">Deux adultes sur trois ont entendu parler de la maladie, mais peu savent ce qui la provoque ni comment la reconnaître.</span></p></div></div>
+      <div class="cap-g2"><div class="cap-card "><h5><span data-i18n="cap.c1.t">Niveau global de connaissances</span></h5><p class="cap-sub"><span data-i18n="cap.c1.s">Score sur 10 points : rôle des reins, définition, gravité, causes et signes de la maladie.</span></p><div class="cap-donut-w"><div class="cap-donut"><svg viewBox="0 0 42 42" aria-hidden="true"><circle cx="21" cy="21" r="15.915" fill="none" stroke="#EFEBE3" stroke-width="5.2"/><circle class="cap-seg" cx="21" cy="21" r="15.915" fill="none" stroke="var(--acc)" stroke-width="5.2" stroke-dasharray="68.0 32.0" stroke-dashoffset="25"/><circle class="cap-seg" cx="21" cy="21" r="15.915" fill="none" stroke="var(--jaune)" stroke-width="5.2" stroke-dasharray="22.8 77.2" stroke-dashoffset="-43.0"/><circle class="cap-seg" cx="21" cy="21" r="15.915" fill="none" stroke="var(--primary)" stroke-width="5.2" stroke-dasharray="9.2 90.8" stroke-dashoffset="-65.8"/></svg><div class="cap-donut-c"><b>68 %</b><span data-i18n="cap.c1.c">de niveau faible</span></div></div><ul class="cap-key"><li><i style="background:var(--acc)"></i><span data-i18n="cap.faible">Faible</span><b>68,0 %</b></li><li><i style="background:var(--jaune)"></i><span data-i18n="cap.moyen">Moyen</span><b>22,8 %</b></li><li><i style="background:var(--primary)"></i><span data-i18n="cap.bon">Bon</span><b>9,2 %</b></li></ul></div><div class="cap-stacks"><div class="cap-stack"><em>Brazzaville</em><span><i style="width:70.9%;background:var(--acc)" title="70.9"></i><i style="width:22.1%;background:var(--jaune)" title="22.1"></i><i style="width:7.0%;background:var(--primary)" title="7.0"></i></span></div><div class="cap-stack"><em>Pointe-Noire</em><span><i style="width:64.9%;background:var(--acc)" title="64.9"></i><i style="width:23.5%;background:var(--jaune)" title="23.5"></i><i style="width:11.5%;background:var(--primary)" title="11.5"></i></span></div></div><p class="cap-stack-n"><span data-i18n="cap.c1.n">Brazzaville : 70,9 % faible, 7,0 % bon · Pointe-Noire : 64,9 % faible, 11,5 % bon</span></p></div><div class="cap-card "><h5><span data-i18n="cap.c2.t">Ce que savent les adultes interrogés</span></h5><div class="cap-rings"><div class="cap-ri"><svg class="cap-ring" viewBox="0 0 42 42" aria-hidden="true"><circle cx="21" cy="21" r="15.915" fill="none" stroke="#EFEBE3" stroke-width="4"/><circle class="cap-arc" cx="21" cy="21" r="15.915" fill="none" stroke="var(--primary)" stroke-width="4" stroke-linecap="round" stroke-dasharray="84.6 15.400000000000006" stroke-dashoffset="25"/><text x="21" y="23.4" text-anchor="middle">84,6%</text></svg><p><span data-i18n="cap.r1">connaissent l’organe « rein »</span></p></div><div class="cap-ri"><svg class="cap-ring" viewBox="0 0 42 42" aria-hidden="true"><circle cx="21" cy="21" r="15.915" fill="none" stroke="#EFEBE3" stroke-width="4"/><circle class="cap-arc" cx="21" cy="21" r="15.915" fill="none" stroke="var(--sec)" stroke-width="4" stroke-linecap="round" stroke-dasharray="63.9 36.1" stroke-dashoffset="25"/><text x="21" y="23.4" text-anchor="middle">63,9%</text></svg><p><span data-i18n="cap.r2">ont déjà entendu parler de l’insuffisance rénale</span></p></div><div class="cap-ri"><svg class="cap-ring" viewBox="0 0 42 42" aria-hidden="true"><circle cx="21" cy="21" r="15.915" fill="none" stroke="#EFEBE3" stroke-width="4"/><circle class="cap-arc" cx="21" cy="21" r="15.915" fill="none" stroke="var(--primary)" stroke-width="4" stroke-linecap="round" stroke-dasharray="90.9 9.099999999999994" stroke-dashoffset="25"/><text x="21" y="23.4" text-anchor="middle">90,9%</text></svg><p><span data-i18n="cap.r3">savent qu’elle peut être mortelle*</span></p></div><div class="cap-ri"><svg class="cap-ring" viewBox="0 0 42 42" aria-hidden="true"><circle cx="21" cy="21" r="15.915" fill="none" stroke="#EFEBE3" stroke-width="4"/><circle class="cap-arc" cx="21" cy="21" r="15.915" fill="none" stroke="var(--sec)" stroke-width="4" stroke-linecap="round" stroke-dasharray="64.5 35.5" stroke-dashoffset="25"/><text x="21" y="23.4" text-anchor="middle">64,5%</text></svg><p><span data-i18n="cap.r4">savent qu’elle ne touche pas que les personnes âgées*</span></p></div></div><p class="cap-fn"><span data-i18n="cap.fn1">* Parmi les 1 140 adultes qui avaient déjà entendu parler de la maladie.</span></p><div class="cap-mini"><i class="ic"><svg viewBox="0 0 24 24"><use href="#i-triangle-exclamation" xlink:href="#i-triangle-exclamation"/></svg></i><p><span data-i18n="cap.mini1"><b>31,8 %</b> des personnes qui connaissent les reins ne savent pas à quoi ils servent ; 11,6 % leur prêtent un rôle dans la sexualité.</span></p></div></div></div>
+      <div class="cap-card large"><h5><span data-i18n="cap.c3.t">Causes de la maladie citées, ville par ville</span></h5><p class="cap-sub"><span data-i18n="cap.c3.s">Parmi les 1 140 adultes qui avaient entendu parler de l’insuffisance rénale, plusieurs réponses possibles. Le chiffre en gras porte sur les deux villes réunies. Le diabète et l’hypertension, premières causes de la maladie au Congo, restent cités par moins d’un adulte sur cinq.</span></p><div class="cap-leg"><span class="lg bzv">Brazzaville <small>(BZV)</small></span><span class="lg pn">Pointe-Noire <small>(PNR)</small></span></div><div class="cap-dbs"><div class="cap-db"><div class="cap-db-l"><span data-i18n="cap.ca1">Alcool / tabac</span><b>20,8 %</b></div><div class="cap-db-t"><span class="cap-db-r" style="left:43.3%;width:49.0%"></span><i class="bzv" style="left:43.3%" title="Brazzaville 13,0 %"></i><i class="pn" style="left:92.3%" title="Pointe-Noire 27,7 %"></i></div></div><div class="cap-db"><div class="cap-db-l"><span data-i18n="cap.ca2">Diabète</span><b>18,0 %</b></div><div class="cap-db-t"><span class="cap-db-r" style="left:50.0%;width:21.3%"></span><i class="bzv" style="left:71.3%" title="Brazzaville 21,4 %"></i><i class="pn" style="left:50.0%" title="Pointe-Noire 15,0 %"></i></div></div><div class="cap-db"><div class="cap-db-l"><span data-i18n="cap.ca3">Automédication</span><b>16,0 %</b></div><div class="cap-db-t"><span class="cap-db-r" style="left:40.3%;width:24.3%"></span><i class="bzv" style="left:40.3%" title="Brazzaville 12,1 %"></i><i class="pn" style="left:64.7%" title="Pointe-Noire 19,4 %"></i></div></div><div class="cap-db"><div class="cap-db-l"><span data-i18n="cap.ca4">Hypertension artérielle</span><b>15,6 %</b></div><div class="cap-db-t"><span class="cap-db-r" style="left:40.0%;width:25.7%"></span><i class="bzv" style="left:65.7%" title="Brazzaville 19,7 %"></i><i class="pn" style="left:40.0%" title="Pointe-Noire 12,0 %"></i></div></div><div class="cap-db"><div class="cap-db-l"><span data-i18n="cap.ca5">Médicaments toxiques</span><b>13,7 %</b></div><div class="cap-db-t"><span class="cap-db-r" style="left:28.7%;width:32.3%"></span><i class="bzv" style="left:28.7%" title="Brazzaville 8,6 %"></i><i class="pn" style="left:61.0%" title="Pointe-Noire 18,3 %"></i></div></div><div class="cap-db"><div class="cap-db-l"><span data-i18n="cap.ca6">Infection</span><b>11,8 %</b></div><div class="cap-db-t"><span class="cap-db-r" style="left:18.0%;width:40.0%"></span><i class="bzv" style="left:18.0%" title="Brazzaville 5,4 %"></i><i class="pn" style="left:58.0%" title="Pointe-Noire 17,4 %"></i></div></div><div class="cap-db"><div class="cap-db-l"><span data-i18n="cap.ca7">Excès de sel</span><b>10,4 %</b></div><div class="cap-db-t"><span class="cap-db-r" style="left:24.0%;width:20.3%"></span><i class="bzv" style="left:24.0%" title="Brazzaville 7,2 %"></i><i class="pn" style="left:44.3%" title="Pointe-Noire 13,3 %"></i></div></div><div class="cap-db"><div class="cap-db-l"><span data-i18n="cap.ca8">Tisanes / plantes</span><b>9,7 %</b></div><div class="cap-db-t"><span class="cap-db-r" style="left:18.7%;width:26.3%"></span><i class="bzv" style="left:18.7%" title="Brazzaville 5,6 %"></i><i class="pn" style="left:45.0%" title="Pointe-Noire 13,5 %"></i></div></div><div class="cap-db"><div class="cap-db-l"><span data-i18n="cap.ca9">Obésité</span><b>6,5 %</b></div><div class="cap-db-t"><span class="cap-db-r" style="left:11.7%;width:21.3%"></span><i class="bzv" style="left:33.0%" title="Brazzaville 9,9 %"></i><i class="pn" style="left:11.7%" title="Pointe-Noire 3,5 %"></i></div></div><div class="cap-db-ax"><div></div><div class="cap-db-axt"><span style="left:0.0%">0 %</span><span style="left:33.3%">10 %</span><span style="left:66.7%">20 %</span><span style="left:100.0%">30 %</span></div></div></div></div>
+      <div class="cap-g2 cap-g2b"><div class="cap-card "><h5><span data-i18n="cap.c4.t">Signes d’alerte cités</span></h5><p class="cap-sub"><span data-i18n="cap.c4.s">Parmi les 1 140 adultes informés. Un sur trois ne connaît aucun signe.</span></p><div class="cap-hbs alerte"><div class="cap-hb"><div class="cap-hb-l"><span data-i18n="cap.si1">Douleurs lombaires</span></div><div class="cap-hb-t"><i style="width:74.5%;background:var(--pl)"></i></div><div class="cap-hb-v">29,8 %</div></div><div class="cap-hb"><div class="cap-hb-l"><span data-i18n="cap.si2">Fatigue importante</span></div><div class="cap-hb-t"><i style="width:65.5%;background:var(--pl)"></i></div><div class="cap-hb-v">26,2 %</div></div><div class="cap-hb"><div class="cap-hb-l"><span data-i18n="cap.si3">Gonflement des pieds</span></div><div class="cap-hb-t"><i style="width:64.8%;background:var(--pl)"></i></div><div class="cap-hb-v">25,9 %</div></div><div class="cap-hb"><div class="cap-hb-l"><span data-i18n="cap.si4">Troubles urinaires</span></div><div class="cap-hb-t"><i style="width:53.0%;background:var(--pl)"></i></div><div class="cap-hb-v">21,2 %</div></div><div class="cap-hb"><div class="cap-hb-l"><span data-i18n="cap.si5">Sang dans les urines</span></div><div class="cap-hb-t"><i style="width:34.0%;background:var(--pl)"></i></div><div class="cap-hb-v">13,6 %</div></div><div class="cap-hb"><div class="cap-hb-l"><span data-i18n="cap.si6">Hypertension artérielle</span></div><div class="cap-hb-t"><i style="width:27.5%;background:var(--pl)"></i></div><div class="cap-hb-v">11,0 %</div></div><div class="cap-hb"><div class="cap-hb-l"><span data-i18n="cap.si7">Ne connaît aucun signe</span></div><div class="cap-hb-t"><i style="width:84.7%;background:var(--acc)"></i></div><div class="cap-hb-v">33,9 %</div></div></div></div><div class="cap-card "><h5><span data-i18n="cap.c5.t">Par où l’information est arrivée</span></h5><p class="cap-sub"><span data-i18n="cap.c5.s">En %, parmi les 1 140 adultes informés. Les campagnes de sensibilisation ne sont citées que par 4 % d’entre eux.</span></p><div class="cap-cols"><div class="cap-col"><b>44,3</b><span><i style="height:88.6%"></i></span><em><span data-i18n="cap.so1">Télévision</span></em></div><div class="cap-col"><b>39,1</b><span><i style="height:78.2%"></i></span><em><span data-i18n="cap.so2">Famille, amis</span></em></div><div class="cap-col"><b>32,0</b><span><i style="height:64.0%"></i></span><em><span data-i18n="cap.so3">Personnel de santé</span></em></div><div class="cap-col"><b>26,2</b><span><i style="height:52.4%"></i></span><em><span data-i18n="cap.so4">Réseaux sociaux</span></em></div><div class="cap-col"><b>14,8</b><span><i style="height:29.6%"></i></span><em><span data-i18n="cap.so5">Radio</span></em></div><div class="cap-col"><b>9,1</b><span><i style="height:18.2%"></i></span><em><span data-i18n="cap.so6">Internet</span></em></div><div class="cap-col"><b>4,0</b><span><i style="height:8.0%"></i></span><em><span data-i18n="cap.so7">Campagnes</span></em></div><div class="cap-col"><b>1,8</b><span><i style="height:3.6%"></i></span><em><span data-i18n="cap.so8">Église, mosquée</span></em></div></div></div></div>
+
+<div class="cap-part"><span class="cap-num">2</span><div><h4><span data-i18n="cap.p2.t">Attitudes</span></h4><p><span data-i18n="cap.p2.c">94,6 % des adultes informés ont une attitude favorable à la prévention. La peur et certaines croyances freinent encore le dépistage.</span></p></div></div>
+      <div class="cap-card"><div class="cap-gauges"><div class="cap-gi"><svg class="cap-gauge" viewBox="0 0 100 56" aria-hidden="true"><path d="M8 50 A42 42 0 0 1 92 50" fill="none" stroke="#EFEBE3" stroke-width="9" stroke-linecap="round"/><path class="cap-arc" d="M8 50 A42 42 0 0 1 92 50" pathLength="100" fill="none" stroke="var(--primary)" stroke-width="9" stroke-linecap="round" stroke-dasharray="94.6 100"/></svg><b>94,6 %</b><p><span data-i18n="cap.j1">jugent la maladie grave</span></p></div><div class="cap-gi"><svg class="cap-gauge" viewBox="0 0 100 56" aria-hidden="true"><path d="M8 50 A42 42 0 0 1 92 50" fill="none" stroke="#EFEBE3" stroke-width="9" stroke-linecap="round"/><path class="cap-arc" d="M8 50 A42 42 0 0 1 92 50" pathLength="100" fill="none" stroke="var(--primary)" stroke-width="9" stroke-linecap="round" stroke-dasharray="83.5 100"/></svg><b>83,5 %</b><p><span data-i18n="cap.j2">trouvent le dépistage précoce important</span></p></div><div class="cap-gi"><svg class="cap-gauge" viewBox="0 0 100 56" aria-hidden="true"><path d="M8 50 A42 42 0 0 1 92 50" fill="none" stroke="#EFEBE3" stroke-width="9" stroke-linecap="round"/><path class="cap-arc" d="M8 50 A42 42 0 0 1 92 50" pathLength="100" fill="none" stroke="var(--primary)" stroke-width="9" stroke-linecap="round" stroke-dasharray="78.2 100"/></svg><b>78,2 %</b><p><span data-i18n="cap.j3">sont prêts à un dépistage gratuit</span></p></div><div class="cap-gi"><svg class="cap-gauge" viewBox="0 0 100 56" aria-hidden="true"><path d="M8 50 A42 42 0 0 1 92 50" fill="none" stroke="#EFEBE3" stroke-width="9" stroke-linecap="round"/><path class="cap-arc" d="M8 50 A42 42 0 0 1 92 50" pathLength="100" fill="none" stroke="var(--primary)" stroke-width="9" stroke-linecap="round" stroke-dasharray="68.2 100"/></svg><b>68,2 %</b><p><span data-i18n="cap.j4">pensent qu’un hypertendu ou un diabétique doit surveiller ses reins</span></p></div><div class="cap-gi"><svg class="cap-gauge" viewBox="0 0 100 56" aria-hidden="true"><path d="M8 50 A42 42 0 0 1 92 50" fill="none" stroke="#EFEBE3" stroke-width="9" stroke-linecap="round"/><path class="cap-arc" d="M8 50 A42 42 0 0 1 92 50" pathLength="100" fill="none" stroke="var(--primary)" stroke-width="9" stroke-linecap="round" stroke-dasharray="66.1 100"/></svg><b>66,1 %</b><p><span data-i18n="cap.j5">pensent qu’on peut la prévenir</span></p></div></div></div>
+      <div class="cap-g3">
+  <div class="cap-card cap-frein">
+    <div class="cap-fr-n">29,4 %</div>
+    <h5><span data-i18n="cap.f1">ont peur du dépistage</span></h5>
+    <div class="cap-vv"><div class="cap-v bzv"><em>BZV</em><span><i style="width:38.1%"></i></span><b>38,1 %</b></div><div class="cap-v pn"><em>PNR</em><span><i style="width:21.6%"></i></span><b>21,6 %</b></div></div>
+  </div>
+  <div class="cap-card cap-frein">
+    <div class="cap-fr-n">18,9 %</div>
+    <h5><span data-i18n="cap.f2">attribuent la maladie à une origine mystique</span></h5>
+    <div class="cap-vv"><div class="cap-v bzv"><em>BZV</em><span><i style="width:26.4%"></i></span><b>26,4 %</b></div><div class="cap-v pn"><em>PNR</em><span><i style="width:12.1%"></i></span><b>12,1 %</b></div></div>
+  </div>
+  <div class="cap-card cap-ok">
+    <div class="cap-fr-n">94,5 %</div>
+    <h5><span data-i18n="cap.f3">iraient d’abord à l’hôpital ou au centre de santé</span></h5>
+    <div class="cap-vv"><div class="cap-v bzv"><em>BZV</em><span><i style="width:90.7%"></i></span><b>90,7 %</b></div><div class="cap-v pn"><em>PNR</em><span><i style="width:97.8%"></i></span><b>97,8 %</b></div></div>
+  </div>
+</div>
+
+<div class="cap-part"><span class="cap-num">3</span><div><h4><span data-i18n="cap.p3.t">Pratiques</span></h4><p><span data-i18n="cap.p3.c">Les habitudes qui abîment les reins restent très répandues, y compris chez les personnes les plus exposées.</span></p></div></div>
+      <div class="cap-g2 cap-g2c"><div class="cap-card "><h5><span data-i18n="cap.c6.t">Prendre des médicaments sans ordonnance</span></h5><p class="cap-sub"><span data-i18n="cap.c6.s">Sur 100 adultes interrogés. Quatre sur cinq le font, un sur trois souvent.</span></p><div class="cap-waf-w"><div class="cap-waf"><i style="background:var(--acc)"></i><i style="background:var(--acc)"></i><i style="background:var(--acc)"></i><i style="background:var(--acc)"></i><i style="background:var(--acc)"></i><i style="background:var(--acc)"></i><i style="background:var(--acc)"></i><i style="background:var(--acc)"></i><i style="background:var(--acc)"></i><i style="background:var(--acc)"></i><i style="background:var(--acc)"></i><i style="background:var(--acc)"></i><i style="background:var(--acc)"></i><i style="background:var(--acc)"></i><i style="background:var(--acc)"></i><i style="background:var(--acc)"></i><i style="background:var(--acc)"></i><i style="background:var(--acc)"></i><i style="background:var(--acc)"></i><i style="background:var(--acc)"></i><i style="background:var(--acc)"></i><i style="background:var(--acc)"></i><i style="background:var(--acc)"></i><i style="background:var(--acc)"></i><i style="background:var(--acc)"></i><i style="background:var(--acc)"></i><i style="background:var(--acc)"></i><i style="background:var(--acc)"></i><i style="background:var(--acc)"></i><i style="background:var(--acc)"></i><i style="background:var(--acc)"></i><i style="background:var(--acc)"></i><i style="background:var(--acc)"></i><i style="background:var(--acc)"></i><i style="background:#D9777B"></i><i style="background:#D9777B"></i><i style="background:#D9777B"></i><i style="background:#D9777B"></i><i style="background:#D9777B"></i><i style="background:#D9777B"></i><i style="background:#D9777B"></i><i style="background:#D9777B"></i><i style="background:#D9777B"></i><i style="background:#D9777B"></i><i style="background:#D9777B"></i><i style="background:#D9777B"></i><i style="background:#D9777B"></i><i style="background:#D9777B"></i><i style="background:#D9777B"></i><i style="background:#D9777B"></i><i style="background:#D9777B"></i><i style="background:#D9777B"></i><i style="background:#D9777B"></i><i style="background:#D9777B"></i><i style="background:#D9777B"></i><i style="background:#D9777B"></i><i style="background:#D9777B"></i><i style="background:#D9777B"></i><i style="background:#D9777B"></i><i style="background:var(--jaune)"></i><i style="background:var(--jaune)"></i><i style="background:var(--jaune)"></i><i style="background:var(--jaune)"></i><i style="background:var(--jaune)"></i><i style="background:var(--jaune)"></i><i style="background:var(--jaune)"></i><i style="background:var(--jaune)"></i><i style="background:var(--jaune)"></i><i style="background:var(--jaune)"></i><i style="background:var(--jaune)"></i><i style="background:var(--jaune)"></i><i style="background:var(--jaune)"></i><i style="background:var(--jaune)"></i><i style="background:var(--jaune)"></i><i style="background:var(--jaune)"></i><i style="background:var(--jaune)"></i><i style="background:var(--jaune)"></i><i style="background:var(--jaune)"></i><i style="background:var(--jaune)"></i><i style="background:var(--pl)"></i><i style="background:var(--pl)"></i><i style="background:var(--pl)"></i><i style="background:var(--pl)"></i><i style="background:var(--pl)"></i><i style="background:var(--pl)"></i><i style="background:var(--pl)"></i><i style="background:var(--pl)"></i><i style="background:var(--pl)"></i><i style="background:var(--pl)"></i><i style="background:var(--pl)"></i><i style="background:var(--pl)"></i><i style="background:var(--pl)"></i><i style="background:var(--pl)"></i><i style="background:var(--pl)"></i><i style="background:var(--pl)"></i><i style="background:var(--pl)"></i><i style="background:var(--pl)"></i><i style="background:var(--pl)"></i><i style="background:var(--pl)"></i><i style="background:var(--pl)"></i></div><ul class="cap-key"><li><i style="background:var(--acc)"></i><span data-i18n="cap.w1">Souvent</span><b>34,2 %</b></li><li><i style="background:#D9777B"></i><span data-i18n="cap.w2">Parfois</span><b>25,4 %</b></li><li><i style="background:var(--jaune)"></i><span data-i18n="cap.w3">Rarement</span><b>19,7 %</b></li><li><i style="background:var(--pl)"></i><span data-i18n="cap.w4">Jamais</span><b>20,7 %</b></li></ul></div></div><div class="cap-card "><h5><span data-i18n="cap.c7.t">Lesquels ?</span></h5><p class="cap-sub"><span data-i18n="cap.c7.s">Parmi les 1 416 adultes qui en prennent. Les anti-inflammatoires sont parmi les plus toxiques pour les reins.</span></p><div class="cap-hbs "><div class="cap-hb"><div class="cap-hb-l"><span data-i18n="cap.m1">Anti-inflammatoires</span></div><div class="cap-hb-t"><i style="width:71.5%;background:var(--acc)"></i></div><div class="cap-hb-v">71,5 %</div></div><div class="cap-hb"><div class="cap-hb-l"><span data-i18n="cap.m2">Antibiotiques</span></div><div class="cap-hb-t"><i style="width:55.8%;background:#C25A5E"></i></div><div class="cap-hb-v">55,8 %</div></div><div class="cap-hb"><div class="cap-hb-l"><span data-i18n="cap.m3">Antalgiques</span></div><div class="cap-hb-t"><i style="width:41.3%;background:#D9777B"></i></div><div class="cap-hb-v">41,3 %</div></div><div class="cap-hb"><div class="cap-hb-l"><span data-i18n="cap.m4">Antipaludiques</span></div><div class="cap-hb-t"><i style="width:10.5%;background:#E7A3A5"></i></div><div class="cap-hb-v">10,5 %</div></div></div></div></div>
+      <div class="cap-tiles"><div class="cap-tile"><div class="cap-tile-h"><span class="cap-tic"><i class="ic"><svg viewBox="0 0 24 24"><use href="#i-clipboard-check" xlink:href="#i-clipboard-check"/></svg></i></span><b>62,0 %</b></div><p><span data-i18n="cap.t1">n’ont jamais fait de bilan de santé</span></p><div class="cap-vv"><div class="cap-v bzv"><em>BZV</em><span><i style="width:63.8%"></i></span><b>63,8 %</b></div><div class="cap-v pn"><em>PNR</em><span><i style="width:60.1%"></i></span><b>60,1 %</b></div></div></div><div class="cap-tile"><div class="cap-tile-h"><span class="cap-tic"><i class="ic"><svg viewBox="0 0 24 24"><use href="#i-heart-pulse" xlink:href="#i-heart-pulse"/></svg></i></span><b>55,5 %</b></div><p><span data-i18n="cap.t2">n’ont pas d’activité physique régulière</span></p><div class="cap-vv"><div class="cap-v bzv"><em>BZV</em><span><i style="width:56.9%"></i></span><b>56,9 %</b></div><div class="cap-v pn"><em>PNR</em><span><i style="width:54.0%"></i></span><b>54,0 %</b></div></div></div><div class="cap-tile"><div class="cap-tile-h"><span class="cap-tic"><i class="ic"><svg viewBox="0 0 24 24"><use href="#i-vial" xlink:href="#i-vial"/></svg></i></span><b>49,1 %</b></div><p><span data-i18n="cap.t3">n’ont jamais contrôlé leur glycémie</span></p><div class="cap-vv"><div class="cap-v bzv"><em>BZV</em><span><i style="width:57.2%"></i></span><b>57,2 %</b></div><div class="cap-v pn"><em>PNR</em><span><i style="width:41.0%"></i></span><b>41,0 %</b></div></div></div><div class="cap-tile"><div class="cap-tile-h"><span class="cap-tic"><i class="ic"><svg viewBox="0 0 24 24"><use href="#i-flask-vial" xlink:href="#i-flask-vial"/></svg></i></span><b>42,2 %</b></div><p><span data-i18n="cap.t4">prennent régulièrement des tisanes pour se soigner</span></p><div class="cap-vv"><div class="cap-v bzv"><em>BZV</em><span><i style="width:46.1%"></i></span><b>46,1 %</b></div><div class="cap-v pn"><em>PNR</em><span><i style="width:38.3%"></i></span><b>38,3 %</b></div></div></div><div class="cap-tile"><div class="cap-tile-h"><span class="cap-tic"><i class="ic"><svg viewBox="0 0 24 24"><use href="#i-stethoscope" xlink:href="#i-stethoscope"/></svg></i></span><b>38,0 %</b></div><p><span data-i18n="cap.t5">n’ont jamais contrôlé leur tension</span></p><div class="cap-vv"><div class="cap-v bzv"><em>BZV</em><span><i style="width:46.5%"></i></span><b>46,5 %</b></div><div class="cap-v pn"><em>PNR</em><span><i style="width:29.4%"></i></span><b>29,4 %</b></div></div></div><div class="cap-tile"><div class="cap-tile-h"><span class="cap-tic"><i class="ic"><svg viewBox="0 0 24 24"><use href="#i-burger" xlink:href="#i-burger"/></svg></i></span><b>32,9 %</b></div><p><span data-i18n="cap.t6">mettent beaucoup de sel dans leurs repas</span></p><div class="cap-vv"><div class="cap-v bzv"><em>BZV</em><span><i style="width:28.6%"></i></span><b>28,6 %</b></div><div class="cap-v pn"><em>PNR</em><span><i style="width:37.2%"></i></span><b>37,2 %</b></div></div></div><div class="cap-tile"><div class="cap-tile-h"><span class="cap-tic"><i class="ic"><svg viewBox="0 0 24 24"><use href="#i-ban" xlink:href="#i-ban"/></svg></i></span><b>24,0 %</b></div><p><span data-i18n="cap.t7">boivent de l’alcool régulièrement</span></p><div class="cap-vv"><div class="cap-v bzv"><em>BZV</em><span><i style="width:31.5%"></i></span><b>31,5 %</b></div><div class="cap-v pn"><em>PNR</em><span><i style="width:16.3%"></i></span><b>16,3 %</b></div></div></div><div class="cap-tile"><div class="cap-tile-h"><span class="cap-tic"><i class="ic"><svg viewBox="0 0 24 24"><use href="#i-ban-smoking" xlink:href="#i-ban-smoking"/></svg></i></span><b>16,1 %</b></div><p><span data-i18n="cap.t8">fument du tabac</span></p><div class="cap-vv"><div class="cap-v bzv"><em>BZV</em><span><i style="width:15.9%"></i></span><b>15,9 %</b></div><div class="cap-v pn"><em>PNR</em><span><i style="width:16.3%"></i></span><b>16,3 %</b></div></div></div></div>
+      <div class="cap-card large"><h5><span data-i18n="cap.c8.t">Les personnes à risque ne sont pas mieux protégées</span></h5><p class="cap-sub"><span data-i18n="cap.c8.s">Pratiques déclarées par les adultes qui se disent hypertendus (306) ou diabétiques (115), sans vérification clinique.</span></p><div class="cap-rk-h"><div></div><span class="hta"><span data-i18n="cap.k.h">Hypertendus</span></span><span class="dia"><span data-i18n="cap.k.d">Diabétiques</span></span></div><div class="cap-rks"><div class="cap-rk"><div class="cap-rk-l"><span data-i18n="cap.k1">Médicaments sans ordonnance</span></div><div class="cap-rk-b hta"><span><i style="width:64.1%"></i></span><b>64,1 %</b></div><div class="cap-rk-b dia"><span><i style="width:54.8%"></i></span><b>54,8 %</b></div></div><div class="cap-rk"><div class="cap-rk-l"><span data-i18n="cap.k2">Anti-inflammatoires sans ordonnance</span></div><div class="cap-rk-b hta"><span><i style="width:44.8%"></i></span><b>44,8 %</b></div><div class="cap-rk-b dia"><span><i style="width:39.1%"></i></span><b>39,1 %</b></div></div><div class="cap-rk"><div class="cap-rk-l"><span data-i18n="cap.k3">Tisanes régulières</span></div><div class="cap-rk-b hta"><span><i style="width:43.1%"></i></span><b>43,1 %</b></div><div class="cap-rk-b dia"><span><i style="width:53.9%"></i></span><b>53,9 %</b></div></div><div class="cap-rk"><div class="cap-rk-l"><span data-i18n="cap.k4">Beaucoup de sel</span></div><div class="cap-rk-b hta"><span><i style="width:31.7%"></i></span><b>31,7 %</b></div><div class="cap-rk-b dia"><span><i style="width:53.0%"></i></span><b>53,0 %</b></div></div><div class="cap-rk"><div class="cap-rk-l"><span data-i18n="cap.k5">Bilan de santé chaque année</span></div><div class="cap-rk-b hta"><span><i style="width:33.7%"></i></span><b>33,7 %</b></div><div class="cap-rk-b dia"><span><i style="width:48.7%"></i></span><b>48,7 %</b></div></div><div class="cap-rk"><div class="cap-rk-l"><span data-i18n="cap.k6">Ont entendu parler de l’IR</span></div><div class="cap-rk-b hta"><span><i style="width:78.8%"></i></span><b>78,8 %</b></div><div class="cap-rk-b dia"><span><i style="width:73.9%"></i></span><b>73,9 %</b></div></div></div></div>
+
+      <div class="cap-fin">
+  <div class="cap-fin-n">
+    <b>8,5 %</b>
+    <p><span data-i18n="cap.fin">seulement des adultes informés ont déjà participé à une campagne de sensibilisation ou de dépistage.</span></p>
+    <div class="cap-vv"><div class="cap-v bzv"><em>BZV</em><span><i style="width:16.2%"></i></span><b>16,2 %</b></div><div class="cap-v pn"><em>PNR</em><span><i style="width:1.7%"></i></span><b>1,7 %</b></div></div>
+  </div>
+  <div class="cap-fin-t">
+    <h5><i class="ic"><svg viewBox="0 0 24 24"><use href="#i-bullseye" xlink:href="#i-bullseye"/></svg></i> <span data-i18n="cap.fin.t">Ce que le programme en retient</span></h5>
+    <p class="cap-fin-c"><span data-i18n="cap.fin.c">La population n’est pas indifférente : elle sait la maladie grave et accepte volontiers le dépistage. Il lui manque une information précise sur ce qui abîme les reins et sur la façon de reconnaître la maladie.</span></p>
+    <ol><li><span data-i18n="cap.l1">Parler des causes, des signes et de la prévention, pas seulement de la gravité de la maladie.</span></li><li><span data-i18n="cap.l2">Faire de chaque consultation d’une personne hypertendue ou diabétique une occasion de surveiller ses reins et de la mettre en garde contre l’automédication.</span></li><li><span data-i18n="cap.l3">Rapprocher le dépistage gratuit des quartiers, en priorité à Pointe-Noire.</span></li><li><span data-i18n="cap.l4">Tenir compte, dans les messages, de la peur du dépistage et des croyances mystiques, plus présentes à Brazzaville.</span></li></ol>
+  </div>
+</div>
+      <div class="chart-cite"><span data-i18n="cap.cite">PNLIR. <em>Connaissances, attitudes et pratiques sur l’insuffisance rénale chez les adultes à Brazzaville et à Pointe-Noire, République du Congo, 2026.</em> Rapport d’étude, novembre 2026. Les pourcentages des deux villes réunies décrivent les adultes interrogés et ne constituent pas une estimation représentative de leur population.</span></div>
+    </div>
+
+    <h3 class="rub-st cap-suite"><i class="ic"><svg viewBox="0 0 24 24"><use href="#i-hospital" xlink:href="#i-hospital"/></svg></i> <span data-i18n="cap.hosp">Données hospitalières et du programme</span></h3>
     <!-- Indicateurs sourcés -->
     <div class="dash-grid">
       <div class="dc"><div class="dc-ic"><i class="ic"><svg viewBox="0 0 24 24"><use href="#i-hospital-user" xlink:href="#i-hospital-user"/></svg></i></div><div class="num counter" data-target="497">0</div><div class="lbl" data-i18n="st.irc.l">Patients atteints d'IRC</div><div class="src" data-i18n="st.irc.s">CHU Brazzaville, 2016–2018</div></div>
@@ -3224,6 +3521,7 @@ document.documentElement.className += ' js';
         <li>Eyeni Sinomono D, Malonga Beri R, Gandzali Ngabe E et coll. « Analyse descriptive de la population des hémodialysés chroniques au Congo-Brazzaville ». <em>Health Sciences and Disease</em> 2021 ; 22(5).</li>
         <li>Sumaili EK, Krzesinski JM, Cohen EP, Nseka NM. « Épidémiologie de la maladie rénale chronique en République démocratique du Congo ». <em>Néphrologie &amp; Thérapeutique</em> 2010.</li>
         <li>Inker LA, Eneanya ND, Coresh J et coll. « New creatinine- and cystatin C-based equations to estimate GFR without race ». <em>N Engl J Med</em> 2021 ; 385(19) : 1737–1749.</li>
+        <li>PNLIR. « Connaissances, attitudes et pratiques sur l’insuffisance rénale chez les adultes à Brazzaville et à Pointe-Noire, République du Congo, 2026 ». Rapport d’étude, Ministère de la Santé et de la Population, novembre 2026.</li>
       </ol>
     </div>
   </div>
@@ -3284,11 +3582,12 @@ document.documentElement.className += ' js';
         <p data-i18n="pj2.d">Deux études transversales menées auprès des adultes des deux plus grandes villes du pays, pour mesurer ce que la population sait réellement de la maladie rénale, ce qu'elle en pense et ce qu'elle fait. Les campagnes de prévention pourront alors viser les idées fausses là où elles persistent.</p>
         <ul class="pj-liste">
           <li data-i18n="pj2.l1">Adultes de 18 ans et plus, interrogés dans les quartiers</li>
-          <li data-i18n="pj2.l2">Dix arrondissements à Brazzaville, ville de 2,1 millions d'habitants</li>
+          <li data-i18n="pj2.l2">Dix arrondissements à Brazzaville, six à Pointe-Noire, soixante quartiers</li>
           <li data-i18n="pj2.l3">Cibler l'automédication et l'usage de produits néphrotoxiques</li>
           <li data-i18n="pj2.l4">Inscrit dans le Plan Stratégique National 2025-2029</li>
         </ul>
-        <span class="pj-etat" data-i18n="pj.etat3">Protocoles rédigés · collecte prévue en septembre 2026</span>
+        <span class="pj-etat fait" data-i18n="pj.etat3">Enquête réalisée · 1 785 adultes interrogés · rapport publié en novembre 2026</span>
+        <a href="#" class="pj-res" onclick="go('stats');setTimeout(function(){var c=document.getElementById('anc-cap');if(c)c.scrollIntoView({behavior:'smooth'});},350);return false"><i class="ic"><svg viewBox="0 0 24 24"><use href="#i-chart-column" xlink:href="#i-chart-column"/></svg></i> <span data-i18n="pj2.res">Voir les résultats</span></a>
       </div>
 
       <div class="pj reveal">
@@ -4002,7 +4301,7 @@ const TR = {
     "faq4.q": "Où se faire dépister gratuitement au Congo ?",
     "faq4.a": "Au CHU de Brazzaville, à l'Hôpital Adolphe-Sicé (Pointe-Noire) et lors des campagnes nationales du PNLIR. Appelez le 06 915 57 53 pour plus d'informations.",
     "stats.title": "Données sur la maladie rénale au Congo",
-    "stats.sub": "Chiffres issus d'études scientifiques publiées et évaluées par les pairs. Chaque indicateur renvoie à sa source.",
+    "stats.sub": "Chiffres issus d’études scientifiques publiées et des enquêtes menées par le programme. Chaque indicateur renvoie à sa source.",
     "stats.causes": "Néphropathies causales de l'IRC",
     "actu.title": "Actualités et Événements",
     "actu.sub": "Les dernières nouvelles du PNLIR et de la santé rénale au Congo",
@@ -4235,6 +4534,111 @@ const TR = {
     "sup.d": "Le PNLIR publie régulièrement affiches, vidéos et messages de prévention sur ses réseaux sociaux. Chaque publication rappelle un geste simple : contrôler sa tension, éviter l'automédication, faire doser sa créatinine.",
     "sup.i": "Suivez-nous et partagez : c'est ainsi que l'information atteint ceux qui en ont besoin.",
     "sup.voir": "Cliquez pour agrandir",
+    "cap.oeil": "Enquête CAP 2026",
+    "cap.titre": "Ce que la population sait, pense et fait de l’insuffisance rénale",
+    "cap.intro": "Étude transversale menée par le PNLIR auprès d’adultes rencontrés dans les quartiers de Brazzaville (22-24 septembre 2026) et de Pointe-Noire (22-27 septembre 2026). C’est la première enquête communautaire de ce type sur la maladie rénale au Congo.",
+    "cap.h1": "adultes interrogés",
+    "cap.h2": "quartiers enquêtés",
+    "cap.h3": "arrondissements",
+    "cap.h4": "de l’effectif prévu atteint",
+    "cap.faible": "Faible",
+    "cap.moyen": "Moyen",
+    "cap.bon": "Bon",
+    "cap.c1.t": "Niveau global de connaissances",
+    "cap.c1.s": "Score sur 10 points : rôle des reins, définition, gravité, causes et signes de la maladie.",
+    "cap.c1.c": "de niveau faible",
+    "cap.c1.n": "Brazzaville : 70,9 % faible, 7,0 % bon · Pointe-Noire : 64,9 % faible, 11,5 % bon",
+    "cap.r1": "connaissent l’organe « rein »",
+    "cap.r2": "ont déjà entendu parler de l’insuffisance rénale",
+    "cap.r3": "savent qu’elle peut être mortelle*",
+    "cap.r4": "savent qu’elle ne touche pas que les personnes âgées*",
+    "cap.c2.t": "Ce que savent les adultes interrogés",
+    "cap.fn1": "* Parmi les 1 140 adultes qui avaient déjà entendu parler de la maladie.",
+    "cap.mini1": "<b>31,8 %</b> des personnes qui connaissent les reins ne savent pas à quoi ils servent ; 11,6 % leur prêtent un rôle dans la sexualité.",
+    "cap.ca1": "Alcool / tabac",
+    "cap.ca2": "Diabète",
+    "cap.ca3": "Automédication",
+    "cap.ca4": "Hypertension artérielle",
+    "cap.ca5": "Médicaments toxiques",
+    "cap.ca6": "Infection",
+    "cap.ca7": "Excès de sel",
+    "cap.ca8": "Tisanes / plantes",
+    "cap.ca9": "Obésité",
+    "cap.c3.t": "Causes de la maladie citées, ville par ville",
+    "cap.c3.s": "Parmi les 1 140 adultes qui avaient entendu parler de l’insuffisance rénale, plusieurs réponses possibles. Le chiffre en gras porte sur les deux villes réunies. Le diabète et l’hypertension, premières causes de la maladie au Congo, restent cités par moins d’un adulte sur cinq.",
+    "cap.si1": "Douleurs lombaires",
+    "cap.si2": "Fatigue importante",
+    "cap.si3": "Gonflement des pieds",
+    "cap.si4": "Troubles urinaires",
+    "cap.si5": "Sang dans les urines",
+    "cap.si6": "Hypertension artérielle",
+    "cap.si7": "Ne connaît aucun signe",
+    "cap.c4.t": "Signes d’alerte cités",
+    "cap.c4.s": "Parmi les 1 140 adultes informés. Un sur trois ne connaît aucun signe.",
+    "cap.so1": "Télévision",
+    "cap.so2": "Famille, amis",
+    "cap.so3": "Personnel de santé",
+    "cap.so4": "Réseaux sociaux",
+    "cap.so5": "Radio",
+    "cap.so6": "Internet",
+    "cap.so7": "Campagnes",
+    "cap.so8": "Église, mosquée",
+    "cap.c5.t": "Par où l’information est arrivée",
+    "cap.c5.s": "En %, parmi les 1 140 adultes informés. Les campagnes de sensibilisation ne sont citées que par 4 % d’entre eux.",
+    "cap.j1": "jugent la maladie grave",
+    "cap.j2": "trouvent le dépistage précoce important",
+    "cap.j3": "sont prêts à un dépistage gratuit",
+    "cap.j4": "pensent qu’un hypertendu ou un diabétique doit surveiller ses reins",
+    "cap.j5": "pensent qu’on peut la prévenir",
+    "cap.f1": "ont peur du dépistage",
+    "cap.f2": "attribuent la maladie à une origine mystique",
+    "cap.f3": "iraient d’abord à l’hôpital ou au centre de santé",
+    "cap.w1": "Souvent",
+    "cap.w2": "Parfois",
+    "cap.w3": "Rarement",
+    "cap.w4": "Jamais",
+    "cap.c6.t": "Prendre des médicaments sans ordonnance",
+    "cap.c6.s": "Sur 100 adultes interrogés. Quatre sur cinq le font, un sur trois souvent.",
+    "cap.m1": "Anti-inflammatoires",
+    "cap.m2": "Antibiotiques",
+    "cap.m3": "Antalgiques",
+    "cap.m4": "Antipaludiques",
+    "cap.c7.t": "Lesquels ?",
+    "cap.c7.s": "Parmi les 1 416 adultes qui en prennent. Les anti-inflammatoires sont parmi les plus toxiques pour les reins.",
+    "cap.t1": "n’ont jamais fait de bilan de santé",
+    "cap.t2": "n’ont pas d’activité physique régulière",
+    "cap.t3": "n’ont jamais contrôlé leur glycémie",
+    "cap.t4": "prennent régulièrement des tisanes pour se soigner",
+    "cap.t5": "n’ont jamais contrôlé leur tension",
+    "cap.t6": "mettent beaucoup de sel dans leurs repas",
+    "cap.t7": "boivent de l’alcool régulièrement",
+    "cap.t8": "fument du tabac",
+    "cap.k1": "Médicaments sans ordonnance",
+    "cap.k2": "Anti-inflammatoires sans ordonnance",
+    "cap.k3": "Tisanes régulières",
+    "cap.k4": "Beaucoup de sel",
+    "cap.k5": "Bilan de santé chaque année",
+    "cap.k6": "Ont entendu parler de l’IR",
+    "cap.c8.t": "Les personnes à risque ne sont pas mieux protégées",
+    "cap.c8.s": "Pratiques déclarées par les adultes qui se disent hypertendus (306) ou diabétiques (115), sans vérification clinique.",
+    "cap.k.h": "Hypertendus",
+    "cap.k.d": "Diabétiques",
+    "cap.l1": "Parler des causes, des signes et de la prévention, pas seulement de la gravité de la maladie.",
+    "cap.l2": "Faire de chaque consultation d’une personne hypertendue ou diabétique une occasion de surveiller ses reins et de la mettre en garde contre l’automédication.",
+    "cap.l3": "Rapprocher le dépistage gratuit des quartiers, en priorité à Pointe-Noire.",
+    "cap.l4": "Tenir compte, dans les messages, de la peur du dépistage et des croyances mystiques, plus présentes à Brazzaville.",
+    "cap.fin": "seulement des adultes informés ont déjà participé à une campagne de sensibilisation ou de dépistage.",
+    "cap.fin.t": "Ce que le programme en retient",
+    "cap.fin.c": "La population n’est pas indifférente : elle sait la maladie grave et accepte volontiers le dépistage. Il lui manque une information précise sur ce qui abîme les reins et sur la façon de reconnaître la maladie.",
+    "cap.cite": "PNLIR. <em>Connaissances, attitudes et pratiques sur l’insuffisance rénale chez les adultes à Brazzaville et à Pointe-Noire, République du Congo, 2026.</em> Rapport d’étude, novembre 2026. Les pourcentages des deux villes réunies décrivent les adultes interrogés et ne constituent pas une estimation représentative de leur population.",
+    "cap.p1.t": "Connaissances",
+    "cap.p1.c": "Deux adultes sur trois ont entendu parler de la maladie, mais peu savent ce qui la provoque ni comment la reconnaître.",
+    "cap.p2.t": "Attitudes",
+    "cap.p2.c": "94,6 % des adultes informés ont une attitude favorable à la prévention. La peur et certaines croyances freinent encore le dépistage.",
+    "cap.p3.t": "Pratiques",
+    "cap.p3.c": "Les habitudes qui abîment les reins restent très répandues, y compris chez les personnes les plus exposées.",
+    "cap.hosp": "Données hospitalières et du programme",
+    "pj2.res": "Voir les résultats",
     "dm.tag": "Dernière campagne",
     "dm.t": "Journée mondiale du diabète : protéger ses reins",
     "dm.date": "14 novembre 2026",
@@ -4318,10 +4722,10 @@ const TR = {
     "pr.b2": "Nos projets",
     "pr.b3": "Soutenir le programme",
     "pj2.l1": "Adultes de 18 ans et plus, interrogés dans les quartiers",
-    "pj2.l2": "Dix arrondissements à Brazzaville, ville de 2,1 millions d'habitants",
+    "pj2.l2": "Dix arrondissements à Brazzaville, six à Pointe-Noire, soixante quartiers",
     "pj2.l3": "Cibler l'automédication et l'usage de produits néphrotoxiques",
     "pj2.l4": "Inscrit dans le Plan Stratégique National 2025-2029",
-    "pj.etat3": "Protocoles rédigés · collecte prévue en septembre 2026",
+    "pj.etat3": "Enquête réalisée · 1 785 adultes interrogés · rapport publié en novembre 2026",
     "a7.title": "Journées de dépistage des maladies rénales",
     "a7.desc": "Deux journées de dépistage gratuit sur trois sites de Brazzaville, organisées par les néphrologues des hôpitaux de la capitale.",
     "cp.tag": "Campagne menée",
@@ -4563,7 +4967,7 @@ const TR = {
     "faq4.q": "Where can I get screened for free in Congo?",
     "faq4.a": "At Brazzaville University Hospital, Adolphe-Sicé Hospital (Pointe-Noire), and during PNLIR national campaigns. Call 06 915 57 53 for more information.",
     "stats.title": "Kidney disease data in Congo",
-    "stats.sub": "Figures drawn from published, peer-reviewed studies. Every indicator links to its source.",
+    "stats.sub": "Figures drawn from published scientific studies and from surveys carried out by the programme. Every indicator links to its source.",
     "stats.causes": "Underlying causes of CKD",
     "actu.title": "News and Events",
     "actu.sub": "The latest news from PNLIR and kidney health in Congo",
@@ -4796,6 +5200,111 @@ const TR = {
     "sup.d": "PNLIR regularly publishes posters, videos and prevention messages on its social media. Each post is a reminder of one simple step: check your blood pressure, avoid self-medication, have your creatinine measured.",
     "sup.i": "Follow us and share: that is how the message reaches those who need it.",
     "sup.voir": "Click to enlarge",
+    "cap.oeil": "KAP survey 2026",
+    "cap.titre": "What people know, think and do about kidney failure",
+    "cap.intro": "Cross-sectional study carried out by PNLIR among adults met in the neighbourhoods of Brazzaville (22-24 September 2026) and Pointe-Noire (22-27 September 2026). It is the first community survey of its kind on kidney disease in Congo.",
+    "cap.h1": "adults surveyed",
+    "cap.h2": "neighbourhoods surveyed",
+    "cap.h3": "districts",
+    "cap.h4": "of the planned sample reached",
+    "cap.faible": "Low",
+    "cap.moyen": "Average",
+    "cap.bon": "Good",
+    "cap.c1.t": "Overall level of knowledge",
+    "cap.c1.s": "Score out of 10: role of the kidneys, definition, severity, causes and signs of the disease.",
+    "cap.c1.c": "low level",
+    "cap.c1.n": "Brazzaville: 70.9% low, 7.0% good · Pointe-Noire: 64.9% low, 11.5% good",
+    "cap.r1": "know what the kidneys are",
+    "cap.r2": "have heard of kidney failure",
+    "cap.r3": "know it can be fatal*",
+    "cap.r4": "know it does not only affect older people*",
+    "cap.c2.t": "What the adults surveyed know",
+    "cap.fn1": "* Among the 1,140 adults who had heard of the disease.",
+    "cap.mini1": "<b>31.8%</b> of those who know the kidneys cannot say what they do; 11.6% believe they play a role in sexuality.",
+    "cap.ca1": "Alcohol / tobacco",
+    "cap.ca2": "Diabetes",
+    "cap.ca3": "Self-medication",
+    "cap.ca4": "High blood pressure",
+    "cap.ca5": "Toxic medicines",
+    "cap.ca6": "Infection",
+    "cap.ca7": "Too much salt",
+    "cap.ca8": "Herbal teas / plants",
+    "cap.ca9": "Obesity",
+    "cap.c3.t": "Causes of the disease cited, city by city",
+    "cap.c3.s": "Among the 1,140 adults who had heard of kidney failure; several answers possible. The figure in bold covers both cities together. Diabetes and high blood pressure, the leading causes of the disease in Congo, are cited by fewer than one adult in five.",
+    "cap.si1": "Lower back pain",
+    "cap.si2": "Severe tiredness",
+    "cap.si3": "Swollen feet",
+    "cap.si4": "Urinary problems",
+    "cap.si5": "Blood in the urine",
+    "cap.si6": "High blood pressure",
+    "cap.si7": "Knows no sign",
+    "cap.c4.t": "Warning signs cited",
+    "cap.c4.s": "Among the 1,140 informed adults. One in three knows no sign at all.",
+    "cap.so1": "Television",
+    "cap.so2": "Family, friends",
+    "cap.so3": "Health workers",
+    "cap.so4": "Social media",
+    "cap.so5": "Radio",
+    "cap.so6": "Internet",
+    "cap.so7": "Campaigns",
+    "cap.so8": "Church, mosque",
+    "cap.c5.t": "Where the information came from",
+    "cap.c5.s": "In %, among the 1,140 informed adults. Awareness campaigns are cited by only 4% of them.",
+    "cap.j1": "consider the disease serious",
+    "cap.j2": "find early screening important",
+    "cap.j3": "are ready for free screening",
+    "cap.j4": "think people with hypertension or diabetes should monitor their kidneys",
+    "cap.j5": "think it can be prevented",
+    "cap.f1": "are afraid of screening",
+    "cap.f2": "attribute the disease to mystical causes",
+    "cap.f3": "would go first to a hospital or health centre",
+    "cap.w1": "Often",
+    "cap.w2": "Sometimes",
+    "cap.w3": "Rarely",
+    "cap.w4": "Never",
+    "cap.c6.t": "Taking medicines without a prescription",
+    "cap.c6.s": "Out of 100 adults surveyed. Four in five do so, one in three often.",
+    "cap.m1": "Anti-inflammatories",
+    "cap.m2": "Antibiotics",
+    "cap.m3": "Painkillers",
+    "cap.m4": "Antimalarials",
+    "cap.c7.t": "Which ones?",
+    "cap.c7.s": "Among the 1,416 adults who take them. Anti-inflammatories are among the most harmful to the kidneys.",
+    "cap.t1": "have never had a health check-up",
+    "cap.t2": "do not exercise regularly",
+    "cap.t3": "have never had their blood sugar checked",
+    "cap.t4": "regularly use herbal teas as treatment",
+    "cap.t5": "have never had their blood pressure checked",
+    "cap.t6": "add a lot of salt to their meals",
+    "cap.t7": "drink alcohol regularly",
+    "cap.t8": "smoke tobacco",
+    "cap.k1": "Medicines without prescription",
+    "cap.k2": "Anti-inflammatories without prescription",
+    "cap.k3": "Regular herbal teas",
+    "cap.k4": "A lot of salt",
+    "cap.k5": "Yearly health check-up",
+    "cap.k6": "Have heard of kidney failure",
+    "cap.c8.t": "People at risk are no better protected",
+    "cap.c8.s": "Practices reported by adults who say they have high blood pressure (306) or diabetes (115), without clinical verification.",
+    "cap.k.h": "Hypertensive",
+    "cap.k.d": "Diabetic",
+    "cap.l1": "Talk about causes, signs and prevention, not only about how serious the disease is.",
+    "cap.l2": "Make every visit by a person with high blood pressure or diabetes a chance to check their kidneys and warn against self-medication.",
+    "cap.l3": "Bring free screening into the neighbourhoods, starting with Pointe-Noire.",
+    "cap.l4": "Address fear of screening and mystical beliefs in the messages, as both are more common in Brazzaville.",
+    "cap.fin": "is the share of informed adults who have ever taken part in an awareness or screening campaign.",
+    "cap.fin.t": "What the programme takes from it",
+    "cap.fin.c": "People are not indifferent: they know the disease is serious and readily accept screening. What they lack is precise information on what damages the kidneys and how to recognise the disease.",
+    "cap.cite": "PNLIR. <em>Knowledge, attitudes and practices on kidney failure among adults in Brazzaville and Pointe-Noire, Republic of Congo, 2026.</em> Study report, November 2026. Percentages for both cities combined describe the adults surveyed and are not a representative estimate of their population.",
+    "cap.p1.t": "Knowledge",
+    "cap.p1.c": "Two adults in three have heard of the disease, but few know what causes it or how to recognise it.",
+    "cap.p2.t": "Attitudes",
+    "cap.p2.c": "94.6% of informed adults have a positive attitude towards prevention. Fear and some beliefs still hold screening back.",
+    "cap.p3.t": "Practices",
+    "cap.p3.c": "Habits that damage the kidneys remain widespread, including among those most at risk.",
+    "cap.hosp": "Hospital and programme data",
+    "pj2.res": "See the results",
     "dm.tag": "Latest campaign",
     "dm.t": "World Diabetes Day: protecting your kidneys",
     "dm.date": "14 November 2026",
@@ -4879,10 +5388,10 @@ const TR = {
     "pr.b2": "Our projects",
     "pr.b3": "Support the programme",
     "pj2.l1": "Adults aged 18 and over, surveyed in their neighbourhoods",
-    "pj2.l2": "Ten districts in Brazzaville, a city of 2.1 million people",
+    "pj2.l2": "Ten districts in Brazzaville, six in Pointe-Noire, sixty neighbourhoods",
     "pj2.l3": "Targeting self-medication and the use of nephrotoxic products",
     "pj2.l4": "Part of the 2025-2029 National Strategic Plan",
-    "pj.etat3": "Protocols written · data collection due September 2026",
+    "pj.etat3": "Survey completed · 1,785 adults surveyed · report published November 2026",
     "a7.title": "Kidney disease screening days",
     "a7.desc": "Two days of free screening at three sites in Brazzaville, run by nephrologists from the capital's hospitals.",
     "cp.tag": "Campaign held",
@@ -5124,7 +5633,7 @@ const TR = {
     "faq4.q": "¿Dónde hacerse un cribado gratuito en el Congo?",
     "faq4.a": "En el Hospital Universitario de Brazzaville, en el Hospital Adolphe-Sicé (Pointe-Noire) y durante las campañas nacionales del PNLIR. Llame al 06 915 57 53 para más información.",
     "stats.title": "Datos sobre la enfermedad renal en el Congo",
-    "stats.sub": "Cifras procedentes de estudios científicos publicados y revisados por pares. Cada indicador remite a su fuente.",
+    "stats.sub": "Cifras procedentes de estudios científicos publicados y de las encuestas realizadas por el programa. Cada indicador remite a su fuente.",
     "stats.causes": "Nefropatías causantes de la IRC",
     "actu.title": "Noticias y Eventos",
     "actu.sub": "Las últimas noticias del PNLIR y de la salud renal en el Congo",
@@ -5357,6 +5866,111 @@ const TR = {
     "sup.d": "El PNLIR publica con regularidad carteles, vídeos y mensajes de prevención en sus redes sociales. Cada publicación recuerda un gesto sencillo: controlar la tensión, evitar la automedicación, medir la creatinina.",
     "sup.i": "Síganos y comparta: así es como la información llega a quienes la necesitan.",
     "sup.voir": "Haga clic para ampliar",
+    "cap.oeil": "Encuesta CAP 2026",
+    "cap.titre": "Lo que la población sabe, piensa y hace sobre la insuficiencia renal",
+    "cap.intro": "Estudio transversal realizado por el PNLIR entre adultos de los barrios de Brazzaville (22-24 de septiembre de 2026) y Pointe-Noire (22-27 de septiembre de 2026). Es la primera encuesta comunitaria de este tipo sobre la enfermedad renal en el Congo.",
+    "cap.h1": "adultos encuestados",
+    "cap.h2": "barrios encuestados",
+    "cap.h3": "distritos",
+    "cap.h4": "de la muestra prevista alcanzada",
+    "cap.faible": "Bajo",
+    "cap.moyen": "Medio",
+    "cap.bon": "Bueno",
+    "cap.c1.t": "Nivel global de conocimientos",
+    "cap.c1.s": "Puntuación sobre 10: función de los riñones, definición, gravedad, causas y signos de la enfermedad.",
+    "cap.c1.c": "nivel bajo",
+    "cap.c1.n": "Brazzaville: 70,9 % bajo, 7,0 % bueno · Pointe-Noire: 64,9 % bajo, 11,5 % bueno",
+    "cap.r1": "conocen el órgano «riñón»",
+    "cap.r2": "han oído hablar de la insuficiencia renal",
+    "cap.r3": "saben que puede ser mortal*",
+    "cap.r4": "saben que no afecta solo a las personas mayores*",
+    "cap.c2.t": "Lo que saben los adultos encuestados",
+    "cap.fn1": "* Entre los 1 140 adultos que habían oído hablar de la enfermedad.",
+    "cap.mini1": "<b>31,8 %</b> de quienes conocen los riñones no saben para qué sirven; el 11,6 % les atribuye un papel en la sexualidad.",
+    "cap.ca1": "Alcohol / tabaco",
+    "cap.ca2": "Diabetes",
+    "cap.ca3": "Automedicación",
+    "cap.ca4": "Hipertensión arterial",
+    "cap.ca5": "Medicamentos tóxicos",
+    "cap.ca6": "Infección",
+    "cap.ca7": "Exceso de sal",
+    "cap.ca8": "Tisanas / plantas",
+    "cap.ca9": "Obesidad",
+    "cap.c3.t": "Causas de la enfermedad citadas, ciudad por ciudad",
+    "cap.c3.s": "Entre los 1 140 adultos que habían oído hablar de la insuficiencia renal; varias respuestas posibles. La cifra en negrita corresponde a las dos ciudades juntas. La diabetes y la hipertensión, primeras causas de la enfermedad en el Congo, las cita menos de un adulto de cada cinco.",
+    "cap.si1": "Dolor lumbar",
+    "cap.si2": "Cansancio intenso",
+    "cap.si3": "Hinchazón de los pies",
+    "cap.si4": "Trastornos urinarios",
+    "cap.si5": "Sangre en la orina",
+    "cap.si6": "Hipertensión arterial",
+    "cap.si7": "No conoce ningún signo",
+    "cap.c4.t": "Signos de alerta citados",
+    "cap.c4.s": "Entre los 1 140 adultos informados. Uno de cada tres no conoce ningún signo.",
+    "cap.so1": "Televisión",
+    "cap.so2": "Familia, amigos",
+    "cap.so3": "Personal sanitario",
+    "cap.so4": "Redes sociales",
+    "cap.so5": "Radio",
+    "cap.so6": "Internet",
+    "cap.so7": "Campañas",
+    "cap.so8": "Iglesia, mezquita",
+    "cap.c5.t": "Por dónde llegó la información",
+    "cap.c5.s": "En %, entre los 1 140 adultos informados. Las campañas de sensibilización solo las cita el 4 %.",
+    "cap.j1": "consideran grave la enfermedad",
+    "cap.j2": "consideran importante el cribado precoz",
+    "cap.j3": "están dispuestos a un cribado gratuito",
+    "cap.j4": "creen que un hipertenso o un diabético debe vigilar sus riñones",
+    "cap.j5": "creen que se puede prevenir",
+    "cap.f1": "tienen miedo al cribado",
+    "cap.f2": "atribuyen la enfermedad a un origen místico",
+    "cap.f3": "acudirían primero al hospital o al centro de salud",
+    "cap.w1": "A menudo",
+    "cap.w2": "A veces",
+    "cap.w3": "Rara vez",
+    "cap.w4": "Nunca",
+    "cap.c6.t": "Tomar medicamentos sin receta",
+    "cap.c6.s": "De cada 100 adultos encuestados. Cuatro de cada cinco lo hacen; uno de cada tres, a menudo.",
+    "cap.m1": "Antiinflamatorios",
+    "cap.m2": "Antibióticos",
+    "cap.m3": "Analgésicos",
+    "cap.m4": "Antipalúdicos",
+    "cap.c7.t": "¿Cuáles?",
+    "cap.c7.s": "Entre los 1 416 adultos que los toman. Los antiinflamatorios están entre los más tóxicos para los riñones.",
+    "cap.t1": "nunca se han hecho un chequeo",
+    "cap.t2": "no hacen actividad física regular",
+    "cap.t3": "nunca se han controlado la glucemia",
+    "cap.t4": "toman tisanas con regularidad para curarse",
+    "cap.t5": "nunca se han controlado la tensión",
+    "cap.t6": "echan mucha sal en las comidas",
+    "cap.t7": "beben alcohol con regularidad",
+    "cap.t8": "fuman tabaco",
+    "cap.k1": "Medicamentos sin receta",
+    "cap.k2": "Antiinflamatorios sin receta",
+    "cap.k3": "Tisanas regulares",
+    "cap.k4": "Mucha sal",
+    "cap.k5": "Chequeo anual",
+    "cap.k6": "Han oído hablar de la IR",
+    "cap.c8.t": "Las personas de riesgo no están mejor protegidas",
+    "cap.c8.s": "Prácticas declaradas por los adultos que se dicen hipertensos (306) o diabéticos (115), sin verificación clínica.",
+    "cap.k.h": "Hipertensos",
+    "cap.k.d": "Diabéticos",
+    "cap.l1": "Hablar de las causas, los signos y la prevención, no solo de la gravedad de la enfermedad.",
+    "cap.l2": "Aprovechar cada consulta de una persona hipertensa o diabética para vigilar sus riñones y advertirle contra la automedicación.",
+    "cap.l3": "Acercar el cribado gratuito a los barrios, con prioridad en Pointe-Noire.",
+    "cap.l4": "Tener en cuenta en los mensajes el miedo al cribado y las creencias místicas, más presentes en Brazzaville.",
+    "cap.fin": "solamente de los adultos informados ha participado alguna vez en una campaña de sensibilización o de cribado.",
+    "cap.fin.t": "Lo que el programa extrae de ello",
+    "cap.fin.c": "La población no es indiferente: sabe que la enfermedad es grave y acepta de buen grado el cribado. Le falta información precisa sobre lo que daña los riñones y sobre cómo reconocer la enfermedad.",
+    "cap.cite": "PNLIR. <em>Conocimientos, actitudes y prácticas sobre la insuficiencia renal en los adultos de Brazzaville y Pointe-Noire, República del Congo, 2026.</em> Informe de estudio, noviembre de 2026. Los porcentajes de las dos ciudades juntas describen a los adultos encuestados y no son una estimación representativa de su población.",
+    "cap.p1.t": "Conocimientos",
+    "cap.p1.c": "Dos de cada tres adultos han oído hablar de la enfermedad, pero pocos saben qué la provoca ni cómo reconocerla.",
+    "cap.p2.t": "Actitudes",
+    "cap.p2.c": "El 94,6 % de los adultos informados tiene una actitud favorable a la prevención. El miedo y algunas creencias siguen frenando el cribado.",
+    "cap.p3.t": "Prácticas",
+    "cap.p3.c": "Los hábitos que dañan los riñones siguen muy extendidos, incluso entre las personas más expuestas.",
+    "cap.hosp": "Datos hospitalarios y del programa",
+    "pj2.res": "Ver los resultados",
     "dm.tag": "Última campaña",
     "dm.t": "Día Mundial de la Diabetes: proteger los riñones",
     "dm.date": "14 de noviembre de 2026",
@@ -5440,10 +6054,10 @@ const TR = {
     "pr.b2": "Nuestros proyectos",
     "pr.b3": "Apoyar el programa",
     "pj2.l1": "Adultos de 18 años o más, encuestados en sus barrios",
-    "pj2.l2": "Diez distritos de Brazzaville, ciudad de 2,1 millones de habitantes",
+    "pj2.l2": "Diez distritos en Brazzaville, seis en Pointe-Noire, sesenta barrios",
     "pj2.l3": "Centrarse en la automedicación y los productos nefrotóxicos",
     "pj2.l4": "Inscrito en el Plan Estratégico Nacional 2025-2029",
-    "pj.etat3": "Protocolos redactados · recogida prevista en septiembre de 2026",
+    "pj.etat3": "Encuesta realizada · 1 785 adultos encuestados · informe publicado en noviembre de 2026",
     "a7.title": "Jornadas de cribado de las enfermedades renales",
     "a7.desc": "Dos jornadas de cribado gratuito en tres centros de Brazzaville, organizadas por los nefrólogos de los hospitales de la capital.",
     "cp.tag": "Campaña realizada",
@@ -5685,7 +6299,7 @@ const TR = {
     "faq4.q": "在刚果哪里可以进行免费筛查？",
     "faq4.a": "可前往布拉柴维尔大学医院、阿道夫-西塞医院（黑角），或参加PNLIR的全国性活动。如需更多信息，请致电06 915 57 53。",
     "stats.title": "刚果肾脏疾病数据",
-    "stats.sub": "数据来自经同行评议的已发表研究，每项指标均标注出处。",
+    "stats.sub": "数据来自已发表的科学研究及本项目开展的调查，每项指标均标注出处。",
     "stats.causes": "导致慢性肾衰的肾病病因",
     "actu.title": "新闻与活动",
     "actu.sub": "PNLIR及刚果肾脏健康领域的最新消息",
@@ -5918,6 +6532,111 @@ const TR = {
     "sup.d": "PNLIR定期在社交平台发布海报、视频与防治提示。每一条内容都在提醒一个简单的动作：量血压、不要自行用药、检测血肌酐。",
     "sup.i": "关注并转发我们：信息正是这样传到最需要它的人手中。",
     "sup.voir": "点击放大查看",
+    "cap.oeil": "2026年知信行调查",
+    "cap.titre": "公众对肾衰竭的认知、态度与行为",
+    "cap.intro": "PNLIR在布拉柴维尔（2026年9月22日至24日）和黑角（2026年9月22日至27日）的社区中对成年人开展的横断面研究，是刚果首次针对肾脏疾病的此类社区调查。",
+    "cap.h1": "名受访成年人",
+    "cap.h2": "个调查街区",
+    "cap.h3": "个区",
+    "cap.h4": "的计划样本完成率",
+    "cap.faible": "较低",
+    "cap.moyen": "中等",
+    "cap.bon": "良好",
+    "cap.c1.t": "整体知识水平",
+    "cap.c1.s": "满分10分：肾脏功能、疾病定义、严重性、病因与症状。",
+    "cap.c1.c": "水平较低",
+    "cap.c1.n": "布拉柴维尔：较低70.9%，良好7.0% · 黑角：较低64.9%，良好11.5%",
+    "cap.r1": "知道“肾脏”这一器官",
+    "cap.r2": "听说过肾衰竭",
+    "cap.r3": "知道它可能致命*",
+    "cap.r4": "知道它并非只影响老年人*",
+    "cap.c2.t": "受访者的知晓情况",
+    "cap.fn1": "* 指1140名听说过该病的受访者。",
+    "cap.mini1": "在知道肾脏的人中，<b>31.8%</b>不清楚其功能，11.6%认为肾脏与性功能有关。",
+    "cap.ca1": "饮酒/吸烟",
+    "cap.ca2": "糖尿病",
+    "cap.ca3": "自行用药",
+    "cap.ca4": "高血压",
+    "cap.ca5": "有毒药物",
+    "cap.ca6": "感染",
+    "cap.ca7": "盐摄入过多",
+    "cap.ca8": "草药茶/植物",
+    "cap.ca9": "肥胖",
+    "cap.c3.t": "按城市统计提及的病因",
+    "cap.c3.s": "对象为1140名听说过肾衰竭的受访者，可多选。粗体数字为两市合计。糖尿病和高血压是刚果肾衰竭的首要病因，但提及者不到五分之一。",
+    "cap.si1": "腰痛",
+    "cap.si2": "严重疲劳",
+    "cap.si3": "双脚浮肿",
+    "cap.si4": "排尿异常",
+    "cap.si5": "尿中带血",
+    "cap.si6": "高血压",
+    "cap.si7": "不知道任何症状",
+    "cap.c4.t": "提及的预警症状",
+    "cap.c4.s": "对象为1140名知情受访者，三分之一不知道任何症状。",
+    "cap.so1": "电视",
+    "cap.so2": "家人朋友",
+    "cap.so3": "医务人员",
+    "cap.so4": "社交媒体",
+    "cap.so5": "广播",
+    "cap.so6": "互联网",
+    "cap.so7": "宣传活动",
+    "cap.so8": "教堂/清真寺",
+    "cap.c5.t": "信息来源",
+    "cap.c5.s": "单位为%，对象为1140名知情受访者。仅4%提到宣传活动。",
+    "cap.j1": "认为该病严重",
+    "cap.j2": "认为早期筛查重要",
+    "cap.j3": "愿意参加免费筛查",
+    "cap.j4": "认为高血压或糖尿病患者应监测肾脏",
+    "cap.j5": "认为可以预防",
+    "cap.f1": "害怕筛查",
+    "cap.f2": "认为该病源于神秘力量",
+    "cap.f3": "会首先前往医院或卫生中心",
+    "cap.w1": "经常",
+    "cap.w2": "有时",
+    "cap.w3": "很少",
+    "cap.w4": "从不",
+    "cap.c6.t": "无处方用药",
+    "cap.c6.s": "每100名受访者中，五分之四有此行为，三分之一经常如此。",
+    "cap.m1": "消炎药",
+    "cap.m2": "抗生素",
+    "cap.m3": "止痛药",
+    "cap.m4": "抗疟药",
+    "cap.c7.t": "哪些药物？",
+    "cap.c7.s": "对象为1416名无处方用药者。消炎药是对肾脏毒性最大的药物之一。",
+    "cap.t1": "从未做过体检",
+    "cap.t2": "没有规律运动",
+    "cap.t3": "从未检测血糖",
+    "cap.t4": "经常用草药茶治病",
+    "cap.t5": "从未测量血压",
+    "cap.t6": "饭菜中放很多盐",
+    "cap.t7": "经常饮酒",
+    "cap.t8": "吸烟",
+    "cap.k1": "无处方用药",
+    "cap.k2": "无处方使用消炎药",
+    "cap.k3": "经常饮用草药茶",
+    "cap.k4": "高盐饮食",
+    "cap.k5": "每年体检",
+    "cap.k6": "听说过肾衰竭",
+    "cap.c8.t": "高危人群并未得到更好的保护",
+    "cap.c8.s": "自报高血压（306人）或糖尿病（115人）的受访者所述行为，未经临床核实。",
+    "cap.k.h": "高血压患者",
+    "cap.k.d": "糖尿病患者",
+    "cap.l1": "宣传应讲清病因、症状和预防方法，而不仅是疾病的严重性。",
+    "cap.l2": "把高血压或糖尿病患者的每次就诊都变成检查肾脏、劝阻自行用药的机会。",
+    "cap.l3": "把免费筛查送到社区，优先覆盖黑角。",
+    "cap.l4": "宣传中要回应对筛查的恐惧和神秘信仰，这两点在布拉柴维尔更为普遍。",
+    "cap.fin": "的知情受访者曾参加过宣传或筛查活动。",
+    "cap.fin.t": "项目从中得出的结论",
+    "cap.fin.c": "公众并非漠不关心：他们知道该病严重，也乐于接受筛查，缺少的是关于何种因素损伤肾脏、如何识别疾病的准确信息。",
+    "cap.cite": "PNLIR.《2026年刚果共和国布拉柴维尔与黑角成年人肾衰竭知信行调查》，研究报告，2026年11月。两市合计百分比仅描述受访者情况，不代表两市总体人口。",
+    "cap.p1.t": "知识",
+    "cap.p1.c": "三分之二的受访者听说过该病，但很少有人知道病因及识别方法。",
+    "cap.p2.t": "态度",
+    "cap.p2.c": "94.6%的知情受访者对预防持积极态度，但恐惧和某些信仰仍阻碍筛查。",
+    "cap.p3.t": "行为",
+    "cap.p3.c": "损害肾脏的习惯依然普遍，高危人群也不例外。",
+    "cap.hosp": "医院与项目数据",
+    "pj2.res": "查看结果",
     "dm.tag": "最新活动",
     "dm.t": "世界糖尿病日：保护您的肾脏",
     "dm.date": "2026年11月14日",
@@ -6001,10 +6720,10 @@ const TR = {
     "pr.b2": "我们的项目",
     "pr.b3": "支持本项目",
     "pj2.l1": "面向18岁以上成年人，入户社区走访",
-    "pj2.l2": "覆盖布拉柴维尔十个区，全市人口210万",
+    "pj2.l2": "布拉柴维尔十个区、黑角六个区，共六十个街区",
     "pj2.l3": "重点关注自行用药与肾毒性产品的使用",
     "pj2.l4": "列入《2025—2029年国家战略计划》",
-    "pj.etat3": "方案已完成 · 预计2026年9月启动数据采集",
+    "pj.etat3": "调查已完成 · 共访问1785名成年人 · 报告于2026年11月发布",
     "a7.title": "肾脏疾病筛查日",
     "a7.desc": "在布拉柴维尔三个地点开展为期两天的免费筛查，由首都各医院的肾科医师共同组织。",
     "cp.tag": "已开展的活动",
@@ -6332,7 +7051,7 @@ const TR = {
     "faq4.q": "أين يمكن إجراء الفحص مجانًا في الكونغو؟",
     "faq4.a": "في مستشفى برازافيل الجامعي، ومستشفى أدولف سيسيه ببوانت نوار، وخلال الحملات الوطنية للبرنامج. للمزيد من المعلومات، اتصل بالرقم 53 57 915 06.",
     "stats.title": "بيانات عن مرض الكلى في الكونغو",
-    "stats.sub": "أرقام مستمدّة من دراسات علمية منشورة ومحكّمة. وكل مؤشر يحيل إلى مصدره.",
+    "stats.sub": "أرقام مستمدّة من دراسات علمية منشورة ومن مسوح أجراها البرنامج. وكل مؤشر يحيل إلى مصدره.",
     "stats.note.t": "حول هذه الأرقام.",
     "stats.note.d": "لا توجد حتى اليوم أي دراسة عن معدل الانتشار بين عموم السكان في جمهورية الكونغو. والبيانات أدناه مستمدّة من دراسات استشفائية ومتعددة المراكز منشورة؛ وهي تصف المرضى المتلقّين للرعاية، لا مجموع السكان. وتعزيز الفحص الوطني يهدف تحديدًا إلى سدّ هذه الفجوة.",
     "st.irc.l": "مرضى القصور الكلوي المزمن",
@@ -6479,6 +7198,111 @@ const TR = {
     "sup.d": "ينشر البرنامج الوطني بانتظام ملصقات ومقاطع مصوّرة ورسائل وقائية على منصّاته الاجتماعية. وكل منشور يذكّر بخطوة بسيطة: قِس ضغطك، تجنّب التداوي الذاتي، افحص الكرياتينين لديك.",
     "sup.i": "تابعنا وشارك المنشورات: هكذا تصل المعلومة إلى من يحتاجها.",
     "sup.voir": "انقر للتكبير",
+    "cap.oeil": "مسح المعارف والمواقف والممارسات 2026",
+    "cap.titre": "ما يعرفه السكان عن القصور الكلوي وما يرونه وما يفعلونه",
+    "cap.intro": "دراسة مقطعية أجراها البرنامج الوطني على بالغين في أحياء برازافيل (22-24 سبتمبر 2026) وبوانت نوار (22-27 سبتمبر 2026)، وهي أول مسح مجتمعي من نوعه عن أمراض الكلى في الكونغو.",
+    "cap.h1": "بالغًا شملهم المسح",
+    "cap.h2": "حيًّا",
+    "cap.h3": "دائرة",
+    "cap.h4": "من العينة المقررة",
+    "cap.faible": "ضعيف",
+    "cap.moyen": "متوسط",
+    "cap.bon": "جيد",
+    "cap.c1.t": "المستوى العام للمعارف",
+    "cap.c1.s": "درجة من 10: دور الكليتين، والتعريف، والخطورة، والأسباب، والعلامات.",
+    "cap.c1.c": "مستوى ضعيف",
+    "cap.c1.n": "برازافيل: 70,9 % ضعيف، 7,0 % جيد · بوانت نوار: 64,9 % ضعيف، 11,5 % جيد",
+    "cap.r1": "يعرفون عضو «الكلية»",
+    "cap.r2": "سمعوا بالقصور الكلوي",
+    "cap.r3": "يعلمون أنه قد يكون قاتلًا*",
+    "cap.r4": "يعلمون أنه لا يصيب كبار السن وحدهم*",
+    "cap.c2.t": "ما يعرفه البالغون المستطلَعون",
+    "cap.fn1": "* من بين 1140 بالغًا سبق أن سمعوا بالمرض.",
+    "cap.mini1": "<b>31,8 %</b> ممن يعرفون الكليتين لا يعرفون وظيفتهما، و11,6 % ينسبون إليهما دورًا في الحياة الجنسية.",
+    "cap.ca1": "الكحول / التبغ",
+    "cap.ca2": "السكري",
+    "cap.ca3": "التداوي الذاتي",
+    "cap.ca4": "ارتفاع ضغط الدم",
+    "cap.ca5": "الأدوية السامة",
+    "cap.ca6": "العدوى",
+    "cap.ca7": "الإفراط في الملح",
+    "cap.ca8": "منقوعات الأعشاب / النباتات",
+    "cap.ca9": "السمنة",
+    "cap.c3.t": "أسباب المرض المذكورة حسب المدينة",
+    "cap.c3.s": "من بين 1140 بالغًا سمعوا بالقصور الكلوي، مع إمكانية تعدد الإجابات. الرقم البارز يخص المدينتين معًا. ويذكر أقل من بالغ واحد من كل خمسة السكري وارتفاع الضغط، وهما أول أسباب المرض في الكونغو.",
+    "cap.si1": "آلام أسفل الظهر",
+    "cap.si2": "تعب شديد",
+    "cap.si3": "تورّم القدمين",
+    "cap.si4": "اضطرابات بولية",
+    "cap.si5": "دم في البول",
+    "cap.si6": "ارتفاع ضغط الدم",
+    "cap.si7": "لا يعرف أي علامة",
+    "cap.c4.t": "علامات الإنذار المذكورة",
+    "cap.c4.s": "من بين 1140 بالغًا مطّلعًا، واحد من كل ثلاثة لا يعرف أي علامة.",
+    "cap.so1": "التلفزيون",
+    "cap.so2": "العائلة والأصدقاء",
+    "cap.so3": "العاملون الصحيون",
+    "cap.so4": "شبكات التواصل",
+    "cap.so5": "الإذاعة",
+    "cap.so6": "الإنترنت",
+    "cap.so7": "الحملات",
+    "cap.so8": "الكنيسة والمسجد",
+    "cap.c5.t": "مصادر المعلومة",
+    "cap.c5.s": "بالنسبة المئوية، من بين 1140 بالغًا مطّلعًا. لم يذكر حملات التوعية سوى 4 % منهم.",
+    "cap.j1": "يرون المرض خطيرًا",
+    "cap.j2": "يرون الكشف المبكر مهمًا",
+    "cap.j3": "مستعدون لكشف مجاني",
+    "cap.j4": "يرون أن مريض الضغط أو السكري يجب أن يراقب كليتيه",
+    "cap.j5": "يرون أنه يمكن الوقاية منه",
+    "cap.f1": "يخشون الكشف",
+    "cap.f2": "ينسبون المرض إلى أسباب غيبية",
+    "cap.f3": "سيتوجهون أولًا إلى المستشفى أو المركز الصحي",
+    "cap.w1": "غالبًا",
+    "cap.w2": "أحيانًا",
+    "cap.w3": "نادرًا",
+    "cap.w4": "أبدًا",
+    "cap.c6.t": "تناول الأدوية دون وصفة",
+    "cap.c6.s": "من كل 100 بالغ، يفعل ذلك أربعة من كل خمسة، وواحد من كل ثلاثة غالبًا.",
+    "cap.m1": "مضادات الالتهاب",
+    "cap.m2": "المضادات الحيوية",
+    "cap.m3": "المسكّنات",
+    "cap.m4": "مضادات الملاريا",
+    "cap.c7.t": "أي أدوية؟",
+    "cap.c7.s": "من بين 1416 بالغًا يتناولونها. ومضادات الالتهاب من أشد الأدوية ضررًا بالكليتين.",
+    "cap.t1": "لم يُجروا قط فحصًا صحيًا شاملًا",
+    "cap.t2": "لا يمارسون نشاطًا بدنيًا منتظمًا",
+    "cap.t3": "لم يفحصوا قط سكر الدم",
+    "cap.t4": "يتداوون بانتظام بمنقوعات الأعشاب",
+    "cap.t5": "لم يقيسوا قط ضغط الدم",
+    "cap.t6": "يضعون الكثير من الملح في طعامهم",
+    "cap.t7": "يشربون الكحول بانتظام",
+    "cap.t8": "يدخنون التبغ",
+    "cap.k1": "أدوية دون وصفة",
+    "cap.k2": "مضادات الالتهاب دون وصفة",
+    "cap.k3": "منقوعات الأعشاب بانتظام",
+    "cap.k4": "الكثير من الملح",
+    "cap.k5": "فحص صحي سنوي",
+    "cap.k6": "سمعوا بالقصور الكلوي",
+    "cap.c8.t": "الفئات المعرّضة للخطر ليست أفضل حماية",
+    "cap.c8.s": "ممارسات صرّح بها بالغون يقولون إنهم مصابون بارتفاع الضغط (306) أو السكري (115)، دون تحقق سريري.",
+    "cap.k.h": "مرضى الضغط",
+    "cap.k.d": "مرضى السكري",
+    "cap.l1": "التحدث عن الأسباب والعلامات والوقاية، لا عن خطورة المرض وحدها.",
+    "cap.l2": "جعل كل استشارة لمريض الضغط أو السكري فرصة لمراقبة كليتيه وتحذيره من التداوي الذاتي.",
+    "cap.l3": "تقريب الكشف المجاني من الأحياء، مع إعطاء الأولوية لبوانت نوار.",
+    "cap.l4": "مراعاة الخوف من الكشف والمعتقدات الغيبية في الرسائل، وهي أكثر انتشارًا في برازافيل.",
+    "cap.fin": "فقط من البالغين المطّلعين شاركوا يومًا في حملة توعية أو كشف.",
+    "cap.fin.t": "ما يستخلصه البرنامج",
+    "cap.fin.c": "السكان ليسوا غير مبالين: فهم يعرفون خطورة المرض ويقبلون الكشف عن طيب خاطر، لكن تنقصهم معلومات دقيقة عمّا يضر الكليتين وكيفية التعرف على المرض.",
+    "cap.cite": "البرنامج الوطني لمكافحة القصور الكلوي. <em>معارف البالغين ومواقفهم وممارساتهم بشأن القصور الكلوي في برازافيل وبوانت نوار، جمهورية الكونغو، 2026.</em> تقرير دراسة، نوفمبر 2026. النسب الخاصة بالمدينتين معًا تصف البالغين المستطلَعين ولا تمثل تقديرًا تمثيليًا لسكانهما.",
+    "cap.p1.t": "المعارف",
+    "cap.p1.c": "سمع اثنان من كل ثلاثة بالغين بالمرض، لكن قلة منهم يعرفون أسبابه أو كيف يتعرفون عليه.",
+    "cap.p2.t": "المواقف",
+    "cap.p2.c": "لدى 94,6 % من البالغين المطّلعين موقف إيجابي من الوقاية، لكن الخوف وبعض المعتقدات ما زالت تعيق الكشف.",
+    "cap.p3.t": "الممارسات",
+    "cap.p3.c": "ما زالت العادات الضارة بالكليتين منتشرة على نطاق واسع، حتى لدى الأكثر عرضة للخطر.",
+    "cap.hosp": "بيانات المستشفيات والبرنامج",
+    "pj2.res": "عرض النتائج",
     "dm.tag": "آخر حملة",
     "dm.t": "اليوم العالمي للسكري: احمِ كليتيك",
     "dm.date": "14 نوفمبر 2026",
@@ -6562,10 +7386,10 @@ const TR = {
     "pr.b2": "مشاريعنا",
     "pr.b3": "ادعم البرنامج",
     "pj2.l1": "بالغون من سن 18 فما فوق، يُستطلعون في أحيائهم",
-    "pj2.l2": "عشر دوائر في برازافيل، مدينة يقطنها 2,1 مليون نسمة",
+    "pj2.l2": "عشر دوائر في برازافيل وست في بوانت نوار، وستون حيًّا",
     "pj2.l3": "التركيز على التداوي الذاتي واستعمال المواد السامة للكلى",
     "pj2.l4": "مُدرجة في الخطة الاستراتيجية الوطنية 2025-2029",
-    "pj.etat3": "البروتوكولات مُعدّة · جمع البيانات في سبتمبر 2026",
+    "pj.etat3": "أُنجز المسح · 1785 بالغًا · نُشر التقرير في نوفمبر 2026",
     "a7.title": "أيام الكشف عن أمراض الكلى",
     "a7.desc": "يومان من الفحص المجاني في ثلاثة مواقع ببرازافيل، نظّمهما أطباء الكلى في مستشفيات العاصمة.",
     "cp.tag": "حملة مُنجزة",
