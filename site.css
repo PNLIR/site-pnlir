@@ -2549,3 +2549,5 @@ body.rtl .abox li::before{left:auto;right:0;}
 .abox li{padding-left:0;display:flex;align-items:flex-start;gap:9px;}
 .abox li i{color:var(--primary);flex-shrink:0;margin-top:.22em;font-size:.82rem;}
 body.rtl .abox li{padding-right:0;}
+.ct-h{display:flex;align-items:center;gap:8px;font-size:.84rem;font-weight:600;color:var(--primary);margin:6px 0 10px;}
+.ct-h .ic{color:var(--acc);}
